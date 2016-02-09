@@ -10,4 +10,4 @@ Ons team bestaat uit de volgende leden:
 
 Matthew Hennesy
 
-Argyle Lopez
+[Argyle Lopez](https://github.com/simonlugte/Team-Supreme/wiki/Argyle-Lopez)
