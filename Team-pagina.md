@@ -13,7 +13,7 @@ Ons team bestaat uit de volgende leden:
 
 
 Link opdracht: 
-
+http://prototyping.cmd.hro.nl/lesmateriaal/ubicom/index.html
 Buisman github opdrachten: https://github.com/buimf/ubipsych/issues/
 
 --------------------------------------------------------------------------------------------------------------------------
