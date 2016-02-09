@@ -12,6 +12,9 @@ Ons team bestaat uit de volgende leden:
 [Argyle Lopez](https://github.com/simonlugte/Team-Supreme/wiki/Argyle-Lopez)
 
 
+[Edison handleiding ](https://github.com/simonlugte/Team-Supreme/wiki/Edison-handleiding)
+
+
 Link opdracht:  http://prototyping.cmd.hro.nl/lesmateriaal/ubicom/index.html
 
 Buisman github opdrachten: https://github.com/buimf/ubipsych/issues/
