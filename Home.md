@@ -8,6 +8,6 @@ Ons team bestaat uit de volgende leden:
 
 [Nick Vermeulen](https://github.com/simonlugte/Team-Supreme/wiki/Nick-Vermeulen)
 
-Matthew Hennesy
+[Matthew Hennsey](https://github.com/simonlugte/Team-Supreme/wiki/Matthew-Hennesy)
 
 [Argyle Lopez](https://github.com/simonlugte/Team-Supreme/wiki/Argyle-Lopez)
