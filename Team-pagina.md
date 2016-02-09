@@ -31,12 +31,7 @@ Uiteindelijk ga je de resultaten van de testen noteren en kijken welke methode h
 The episode describes the scientific method and illustrates each of the phases that compose it. The main character observes the phenomenon that is going to be analysed —the growth of two plants—, and develops a hypothesis. Together with the rest of characters, he designs an experiment to prove the hypothesis. The episode is centred on the experimentation phase, in which each character develops an experiment that leads them to the analysis of results, which is the end of the episode.
 
 
-Test your yypothesis:
-Reflectie op ubipsych
-moet een bepaalde flow hebben
-een consequente flow of opbouw van het project
-het moet coherent zijn aan het programma
-
+Test your hyypothesis:
 Scientific method
 Hoe je een gecontroleerd experiment uitvoert
 
