@@ -6,7 +6,7 @@ Ons team bestaat uit de volgende leden:
 
 [Roland Donk](https://github.com/simonlugte/Team-Supreme/wiki/Roland-Donk)
 
-Nick Vermeulen
+[Nick Vermeulen](https://github.com/simonlugte/Team-Supreme/wiki/Nick-Vermeulen)
 
 Matthew Hennesy
 
