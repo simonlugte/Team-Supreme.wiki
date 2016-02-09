@@ -17,5 +17,7 @@ Buisman github opdrachten: https://github.com/buimf/ubipsych/issues/
 --------------------------------------------------------------------------------------------------------------------------
 Testfase:
 
+The scientific method filmpje:
+
 
 
