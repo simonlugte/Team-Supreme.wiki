@@ -1,1 +1,1 @@
-Dit is de persoonlijke pagina van Argyle Lopez
+Dit is de persoonlijke pagina van Argyle.
