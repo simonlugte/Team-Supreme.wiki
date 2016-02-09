@@ -3,3 +3,11 @@ Dit wordt onze teampagina. Hier gaan wij vertellen wat wij gaan doen aankomende 
 Ons team bestaat uit de volgende leden:
 
 [Simon Lugte](https://github.com/simonlugte/Team-Supreme/wiki/Simon-Lugte)
+
+Roland Donk
+
+Nick Vermeulen
+
+Matthew Hennesy
+
+Argyle Lopez
