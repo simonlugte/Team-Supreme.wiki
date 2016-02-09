@@ -10,3 +10,6 @@ Ons team bestaat uit de volgende leden:
 [Matthew Hennsey](https://github.com/simonlugte/Team-Supreme/wiki/Matthew-Hennesy)
 
 [Argyle Lopez](https://github.com/simonlugte/Team-Supreme/wiki/Argyle-Lopez)
+
+
+Buisman github opdrachten: https://github.com/buimf/ubipsych/issues/9
