@@ -4,7 +4,7 @@ Ons team bestaat uit de volgende leden:
 
 [Simon Lugte](https://github.com/simonlugte/Team-Supreme/wiki/Simon-Lugte)
 
-Roland Donk
+[Roland Donk](https://github.com/simonlugte/Team-Supreme/wiki/Roland-Donk)
 
 Nick Vermeulen
 
