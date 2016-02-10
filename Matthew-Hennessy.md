@@ -1,6 +1,6 @@
 # Vertel in eigen woorden het verhaal van gecontroleerd experimenteren #9
 
-### Scientific method 
+## Scientific method 
 
 ##### Hoe voer je een gecontroleerd experiment uit?
 1. Research de vraag
@@ -18,7 +18,7 @@ Denk aan een hardloopwedstrijd waarin alle lopers beginnen op hetzelfde punt op 
 1. De oorzaak is de renner zijn capaciteit om hard te (kunnen) lopen en dit zorgt voor een variabele; de tijd. 
 2. Het gevolg: de renner zijn tijd.
 
-##### Wat hebben variabelen te maken met een gecontroleerd en fair experiment? 
+### Wat hebben variabelen te maken met een gecontroleerd en fair experiment? 
 Er zijn drie verschillende variabelen: 
 ###### a. independent (manipulated) variable - IV [onafhankelijke variabel] “THE CAUSE” wat verander ik met opzet (de oorzaak)
 ######b. dependent (responding) variable - DV [afhankelijke variabel] “THE EFFECT” wat gebeurt er wanneer a. wordt aangepast? wat is het effect?
