@@ -19,6 +19,8 @@ Link opdracht:  http://prototyping.cmd.hro.nl/lesmateriaal/ubicom/index.html
 
 Buisman github opdrachten: https://github.com/buimf/ubipsych/issues/
 
+Arduino link: http://www.gearbest.com/development-boards/pp_211519.html 
+
 --------------------------------------------------------------------------------------------------------------------------
 **Testfase**
 
