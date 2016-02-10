@@ -107,7 +107,7 @@ Voeg mogelijke, verwachte, ongewenste antwoorden per rij toe.
 19. Lunch vergeten > Geluncht hebben
 20. Afspraak maken > Afspraak nakomen
 
-### 20 vragen: "Gekochte consumptiemiddelen > Weggooien van consumptiemiddelen"
+### 20 vragen: "Aankoop van consumptiemiddelen > Weggooien van consumptiemiddelen"
 1. Welke consumptiemiddelen gebruik je dagelijks?
 2. Welke consumptiemiddelen gebruik je met uitzondering?
 3. Kun je je recepten bedenken met consumptiemiddelen welke je anders weg zou gooien?
@@ -128,7 +128,3 @@ Voeg mogelijke, verwachte, ongewenste antwoorden per rij toe.
 18. Hoeveel geld geef je uit aan consumptiemiddelen?
 19. Hoeveel geld denk je dat je weg gooit aan consumptiemiddelen om welke reden dan ook?
 20. Ben je bewust wat wat je in huis hebt aan consumptiemiddelen?
-
-planning voor dit ontwerp blok
-ontwerpuitdaging, met beschrijving van doelgroep en huidige en gewenste situatie.
-geprioriteerde lijst van vragen aan de doelgroep, met antwoordsoorten per vraag.
