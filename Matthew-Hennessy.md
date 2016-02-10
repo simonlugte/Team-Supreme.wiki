@@ -121,7 +121,7 @@ Voeg mogelijke, verwachte, ongewenste antwoorden per rij toe.
 17. Vind je het zonde om consumptiemiddelen weg te gooien?
 18. Hoeveel geld geef je uit aan consumptiemiddelen?
 19. Hoeveel geld denk je dat je weg gooit aan consumptiemiddelen om welke reden dan ook?
-20. Ben je bewust wat wat je weggooit?
+20. Ben je bewust wat wat je in huis hebt aan consumptiemiddelen?
 
 planning voor dit ontwerp blok
 ontwerpuitdaging, met beschrijving van doelgroep en huidige en gewenste situatie.
