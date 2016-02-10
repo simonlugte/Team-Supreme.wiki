@@ -70,3 +70,61 @@ In het voorbeeld hierboven zie je twee lijnen welke even lang zijn. Perceptueel 
 De human-centered designer richt zich op de fysieke ruimte, je hebt namelijk (bijna) altijd een interface nodig waar je de gebruiker aan bloot stelt. De mens staat hierbij centraal, hier maak je de interface voor. Hoe moet je nu kijken naar gedrag en eigenschappen om een juist experiment uit te voeren? Je moet hierbij kijken naar het mentale model en de fysieke ruimte meer los laten.
 
 Het concept staat vaak centraal en in de eindfase worden er pas A-B testen gedaan. Kijk naar het gedrag van je gebruikers, zet dat centraal, in plaats van dat je je zo richt op het conceptuele  deel. Door de context beter te begrijpen kun je je beter richten op je gecontroleerd experiment, omdat je de omgevingsfactoren beter begrijpt. Als je kijkt naar sensoren voor Arduino, dan zijn het over het algemeen afgeleide van (functies van) organen van het menselijk lichaam. Ik probeer jullie denk kader te verruimen, niet te omsluiten.
+
+# Ontwerpuitdagingen, vragen & testontwerp #3
+
+Elk teamlid stelt minimaal 20 (DUS IN TOTAAL MINIMAAL 20) mogelijke en onmogelijke problematische overgangen in het leven van een student voor. je hebt hier veel vrijheid in dus het mag voor een student van de 18e eeuw zijn, of voor een van 2050.
+
+Convergeer hierna en kies van alle ontwerp uitdagingen één om uit te werken.
+Bedenk hierna vragen om aan je doelgroep te stellen, divergeer en convergeer. 
+ELK TEAMLID TEN MINSTE 20.
+Stel een lijst op van de vragen, geprioriteerd en gesorteerd op MoSCoW.
+Voeg mogelijke, verwachte, ongewenste antwoorden per rij toe.
+
+### 20 problematische overgangen
+1. Vermoeidheid > Uitrusten
+2. Ongeluk > Revalidatie
+3. Verdrinken > Zwemmen
+4. Eenzaamheid > Geluk
+5. Geen geld > Rijkdom
+6. Sober > Dronken
+7. Lekke band > Band plakken
+8. Zwakke weerstand > Beterschap
+9. Verdwaald > Betrouwbare sturing
+10. Locatie onbekend > Eindpunt bereiken
+11. Overlijden > Begraven worden
+12. Warmteverlies > Goed geïsoleerd 
+13. Niet weten wat je in huis hebt > Gevulde voorraadkast
+14. Koude douche > Warm water
+15. Regent buiten > Droog aankomen
+16. Overgewicht > Afvallen
+17. Slechte communicatie > Duidelijke informatie
+18. Probleem > Oplossing
+19. Probleem > Oplossing
+20. Probleem > Oplossing
+
+### 20 vragen aan de doelgroep
+1. Vermoeidheid > Uitrusten
+2. Ongeluk > Revalidatie
+3. Verdrinken > Zwemmen
+4. Eenzaamheid > Geluk
+5. Geen geld > Rijkdom
+6. Sober > Dronken
+7. Lekke band > Band plakken
+8. Zwakke weerstand > Beterschap
+9. Verdwaald > Betrouwbare sturing
+10. Locatie onbekend > Eindpunt bereiken
+11. Overlijden > Begraven worden
+12. Warmteverlies > Goed geïsoleerd 
+13. Niet weten wat je in huis hebt > Gevulde voorraadkast
+14. Koude douche > Warm water
+15. Regent buiten > Droog aankomen
+16. Overgewicht > Afvallen
+17. Slechte communicatie > Duidelijke informatie
+18. Probleem > Oplossing
+19. Probleem > Oplossing
+20. Probleem > Oplossing
+
+planning voor dit ontwerp blok
+ontwerpuitdaging, met beschrijving van doelgroep en huidige en gewenste situatie.
+geprioriteerde lijst van vragen aan de doelgroep, met antwoordsoorten per vraag.
