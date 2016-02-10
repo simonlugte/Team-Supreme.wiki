@@ -1,4 +1,4 @@
-**Dit is de persoonlijke pagina van Simon Lugte**
+# Simon Lugte persoonlijke pagina
 
 Belangrijke punten Raul:
 - Kritsche reflecteren verslag. 
@@ -7,6 +7,10 @@ Belangrijke punten Raul:
 Flow - consequent - context van experiment - opbouw maken van elke dag. 
 
 --------------------------------------------------------------------------------------------------------------------------
+
+Belangrijke punten .....
+- 
+
 
 **Prototype sprint:**
 In de eerste sprint hebben wij als team een Github aangemaakt voor de onderlingen taken en informatie uitwisseling. Hier hebben wij als team de mogelijkheden van de Edison Robot ontdekt. De Edison kan je door programma's Dingen aanleren . De robot heeft een Buzzer/klap detector, lichtsensor en infrarood. Door de Edison een barcode te laten scannen is hij is staat om bepaalde taken uit voeren. Met de EdWare software voor op de pc is het mogelijk om zelf opdrachten te geven aan de Edison. Door programma's en parcours te bouwen waar de Edsion mee getest kan worden. 
@@ -74,27 +78,27 @@ Zien / horen / ruiken / proeven / voelen
 **ontwerpfase**
 In deze sprint heb ik 20 mogelijke situaties bedacht waarin een overgang plaatstvind die verbeterd kan worden. Nadat ieder teamlid de mogelijke situaties besprokken hadden hebben wij een casus gekozen. Wij gaan ons richten op voedsel verspillen en het besef van wat je in je voorraadkast en koelkast hebt.
 
-Bij deze casus heb ik een aantal vragen opgesteld en onderverdeeld d.m.v de MoSCoW-methode:
-1. Hoe vaak gooi je eten weg?
-2. Wat is dit voor eten?
-3. Hoe groot is de hoeveelheid die je weggooit?
-4. hoe vaak doe je boodschappen?
-5. Voor hoe veel personen kook je?
-6. Waardoor komt het dat je eten weggooit?
-7. wat zou er voor zorgen dat je minder eten weg zou gooien?
-8. Weet jij wat je aan producten thuis hebt in de koelkast?
-9. Weet jij wat je aan producten thuis hebt in de voorraadkast?
-10. Hoe lang na de houdbaarheid gooi jij je eten weg?
-11. Ben je bewust van de houdbaarheid data op je producten in huis?
-12. Kook je vaak te veel?
-13. Bewaar je restjes? 
-14. Maak je gebruik van een vriezer?
-15. Plan je je week eet budget?
-16. Zou je gebruik maken van een product die jou meer houvast geeft in de inzichten van je voorraad?
-17. Wat voel je als je eten weggooit?
-18. Hoe veel geld geef je wekelijks uit aan je boodschappen?
-19. Doe je op verschillende momenten in week boodschappen? Zo ja ligt dat aan de producten?
-20. Zou je gebruik maken van diensten die het boodschappen doen en het eten gemakkelijker maakt en je daar geld mee bespaart? 
+Bij deze casus heb ik een aantal vragen opgesteld voor de doelgroep: studenten.
+* Hoe vaak gooi je eten weg?
+* Wat is dit voor eten?
+* Hoe groot is de hoeveelheid die je weggooit?
+* hoe vaak doe je boodschappen?
+* Voor hoe veel personen kook je?
+* Waardoor komt het dat je eten weggooit?
+* wat zou er voor zorgen dat je minder eten weg zou gooien?
+* Weet jij wat je aan producten thuis hebt in de koelkast?
+* Weet jij wat je aan producten thuis hebt in de voorraadkast?
+* Hoe lang na de houdbaarheid gooi jij je eten weg?
+* Ben je bewust van de houdbaarheid data op je producten in huis?
+* Kook je vaak te veel?
+* Bewaar je restjes? 
+* Maak je gebruik van een vriezer?
+* Plan je je week eet budget?
+* Zou je gebruik maken van een product die jou meer houvast geeft in de inzichten van je voorraad?
+* Wat voel je als je eten weggooit?
+* Hoe veel geld geef je wekelijks uit aan je boodschappen?
+* Doe je op verschillende momenten in week boodschappen? Zo ja ligt dat aan de producten?
+* Zou je gebruik maken van diensten die het boodschappen doen en het eten gemakkelijker maakt en je daar geld mee bespaart? 
 
 
 
