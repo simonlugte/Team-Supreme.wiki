@@ -48,9 +48,9 @@ Er moet een duidelijke OORZAAK > GEVOLG relatie zijn met je gecontroleerd experi
 6. Er is geen output zonder input.
 
 ### Beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones
-1. Reageren op prikkels
-2. Situatie afhankelijke afwegingen / keuzes maken
-3. Dingen opslaan en herkennen / leren van ervaringen
+1. Het vermogen om te kunnen reageren op prikkels.
+2. Het vermogen om te kunnen oordelen in specifieke situaties. Ook afhankelijke bewegingen kunnen niet gemaakt worden zonder input te moeten geven aan de robot/drone.
+3. Informatie opslaan en het leren door middel van herkenning/ervaring.
 4. Doel voor ogen nemen en deze zien te behalen
 5. Hebben een beperkt energieniveau
 
