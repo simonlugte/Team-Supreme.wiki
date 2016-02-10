@@ -76,8 +76,6 @@ Het concept staat vaak centraal en in de eindfase worden er pas A-B testen gedaa
 Elk teamlid stelt minimaal 20 (DUS IN TOTAAL MINIMAAL 20) mogelijke en onmogelijke problematische overgangen in het leven van een student voor. je hebt hier veel vrijheid in dus het mag voor een student van de 18e eeuw zijn, of voor een van 2050.
 
 Convergeer hierna en kies van alle ontwerp uitdagingen één om uit te werken.
-Bedenk hierna vragen om aan je doelgroep te stellen, divergeer en convergeer. 
-ELK TEAMLID TEN MINSTE 20.
 Stel een lijst op van de vragen, geprioriteerd en gesorteerd op MoSCoW.
 Voeg mogelijke, verwachte, ongewenste antwoorden per rij toe.
 
@@ -99,11 +97,11 @@ Voeg mogelijke, verwachte, ongewenste antwoorden per rij toe.
 15. Regent buiten > Droog aankomen
 16. Overgewicht > Afvallen
 17. Slechte communicatie > Duidelijke informatie
-18. Probleem > Oplossing
-19. Probleem > Oplossing
-20. Probleem > Oplossing
+18. Planning maken > Afronden to-do-list
+19. Lunch vergeten > Geluncht hebben
+20. Afspraak maken > Afspraak nakomen
 
-### 20 vragen aan de doelgroep
+### 20 vragen: "Gekochte consumptiemiddelen > Weggooien van consumptiemiddelen"
 1. Vermoeidheid > Uitrusten
 2. Ongeluk > Revalidatie
 3. Verdrinken > Zwemmen
