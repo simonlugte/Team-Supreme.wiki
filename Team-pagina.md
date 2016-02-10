@@ -20,7 +20,7 @@ Link opdracht:  http://prototyping.cmd.hro.nl/lesmateriaal/ubicom/index.html
 Buisman github opdrachten: https://github.com/buimf/ubipsych/issues/
 
 --------------------------------------------------------------------------------------------------------------------------
-Testfase:
+**Testfase**
 
 The scientific method filmpje:
 Bij gecontroleerd experimenteren “observeer” je als eerste een bepaalde situatie om een probleem vast te stellen. Als voorbeeld in het filmpje wordt gebruikt dat 1 plant groter is dan de ander (sneller groeit).
@@ -99,7 +99,7 @@ Er moet een duidelijke OORZAAK > GEVOLG relatie zijn met je gecontroleerd experi
 Test video 1
 
 
-Science guide
+**Science guide**
 definieer variabelen en definieer het probleem 
 
 Maak hypotheses gebaseerd op bewijs 
@@ -148,5 +148,12 @@ zorg er voor dat het meetbaar is met nummers / getallen
 Controlled
 je houd alles het zelfde
 zorg er voor dat je toelicht wat je moet toelichten en leg uit hoe je er voor gaat zorgen dat alles het zelfde blijft
+
+
+--------------------------------------------------------------------------------------------------------------------------
+
+**Analyse sprint**
+
+
 
 
