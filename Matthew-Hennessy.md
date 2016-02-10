@@ -12,9 +12,7 @@
 
 VARIABELE = MOGELIJK OM TE VERANDEREN
 
-Denk aan een hardloopwedstrijd waarin alle lopers beginnen op hetzelfde punt op dezelfde tijd beginnen
-
-Waar is hier de variabele? De variabele is hierbij de hardloper zelf; omdat elke hardloper een eigen snelheid heeft.
+Denk aan een hardloopwedstrijd waarin alle lopers beginnen op hetzelfde punt op dezelfde tijd beginnen. Waar is hier de variabele? De variabele is hierbij de hardloper zelf; omdat elke hardloper een eigen snelheid heeft.
 
 ##### Er is een oorzaak en gevolg in een hardlooprace oorzaak: 
 1. De oorzaak is de renner zijn capaciteit om hard te (kunnen) lopen en dit zorgt voor een variabele; de tijd. 
