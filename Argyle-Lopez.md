@@ -1,33 +1,32 @@
-*persoonlijke pagina van Argyle Lopez*
 
 # Ontwerpen dag 1
 
-**Convergeren**
-uitslapen - vroeg opstaan 
-veel huiswerk - niks te doen 
-arm - rijk
-besluiteloos - besluit vol
-telefoon - geen whatsapp
-inspiratieloos - inspiratie 
-papier - digitaal 
-deadline - alle tijd
-online - online 
-reizen - ov vergeten 
-concentreren - afgeleid 
-fietsband vol - lekke band 
-eten kopen - weg gooien 
-overgewicht - afvallen
-twijfel - zeker weten 
-sober - dronken 
-grappig - saai
-boodschappen kopen - weg gooien
-lachen - huilen 
-diploma - ongeschoold 
+### Convergeren
+1. uitslapen - vroeg opstaan 
+2. veel huiswerk - niks te doen 
+3. arm - rijk
+4. besluiteloos - besluit vol
+5. telefoon - geen whatsapp
+6. inspiratieloos - inspiratie 
+7. papier - digitaal 
+8. deadline - alle tijd
+9. online - online 
+10. reizen - ov vergeten 
+11. concentreren - afgeleid 
+12. fietsband vol - lekke band 
+13. eten kopen - weg gooien 
+14. overgewicht - afvallen
+15. twijfel - zeker weten 
+16. sober - dronken 
+17. grappig - saai
+18. boodschappen kopen - weg gooien
+19. lachen - huilen 
+20. diploma - ongeschoold 
 
-* divergeren *
+### Divergeren
 boodschappen kopen - weg gooien
 
-* twintig vragen voor de doelgroep *
+### twintig vragen voor de doelgroep
 waar doe je boodschappen?
 hoe vaak doe je boodschappen?
 Hoe veel geld geef je er aan uit
