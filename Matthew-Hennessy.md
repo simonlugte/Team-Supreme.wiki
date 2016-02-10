@@ -104,7 +104,7 @@ Voeg mogelijke, verwachte, ongewenste antwoorden per rij toe.
 ### 20 vragen: "Gekochte consumptiemiddelen > Weggooien van consumptiemiddelen"
 1. Welke consumptiemiddelen gebruik je dagelijks?
 2. Welke consumptiemiddelen gebruik je met uitzondering?
-3. Kun je recepten bedenken met consumptiemiddelen welke je anders weg zou gooien?
+3. Kun je je recepten bedenken met consumptiemiddelen welke je anders weg zou gooien?
 4. Blijven er vaak consumptiemiddelen in huis liggen waarvan de houdbaarheidsdatum verstrijkt? 
 5. Koop je met enige regelmaat consumptiemiddelen welke je met impuls aanschaft?
 6. Gebeurt het dat consumptiemiddelen wegens die reden niet worden geconsumeerd?
@@ -112,16 +112,16 @@ Voeg mogelijke, verwachte, ongewenste antwoorden per rij toe.
 8. Worden deze consumptiemiddelen gekocht om te verwerken in maaltijden? Maak je een planning voor je maaltijden?
 9. Wat gebeurt er met consumptiemiddelen wanneer na bereiding blijkt dat er teveel is klaargemaakt?
 10. Komt het door de variatie aan consumptiemiddelen voor dat er resten overblijven welke uiteindelijk worden weggegooid?
-11. Vind je het belangrijk om 
-12. Warmteverlies > Goed geïsoleerd 
-13. Niet weten wat je in huis hebt > Gevulde voorraadkast
-14. Koude douche > Warm water
-15. Regent buiten > Droog aankomen
-16. Overgewicht > Afvallen
-17. Slechte communicatie > Duidelijke informatie
-18. Probleem > Oplossing
-19. Probleem > Oplossing
-20. Probleem > Oplossing
+11. Heb je moeite met het bedenken van recepten wanneer er consumptiemiddelen overblijven?
+12. Worden er veel consumptiemiddelen weggegooid?
+13. Gooi je op dagelijkse basis consumptiemiddelen weg door derving of een overschrijding aan houdbaarheidsdatum?
+14. Heb je een volle koelkast, of haal je wat je nodig hebt voor een specifieke maaltijd?
+15. Vries je consumptiemiddelen in?
+16. Wordt er afval uit consumptiemiddelen gesorteerd?
+17. Vind je het zonde om consumptiemiddelen weg te gooien?
+18. Hoeveel geld geef je uit aan consumptiemiddelen?
+19. Hoeveel geld denk je dat je weg gooit aan consumptiemiddelen om welke reden dan ook?
+20. Ben je bewust wat wat je weggooit?
 
 planning voor dit ontwerp blok
 ontwerpuitdaging, met beschrijving van doelgroep en huidige en gewenste situatie.
