@@ -1,9 +1,6 @@
 # Vertel in eigen woorden het verhaal van gecontroleerd experimenteren #9
 
-Reflectie op ubipsych moet een bepaalde flow hebben een consequente flow of opbouw van het project het moet coherent zijn aan het programma
-
-Scientific method Hoe je een gecontroleerd experiment uitvoert
-
+### Scientific method Hoe je een gecontroleerd experiment uitvoert
 1. Research de vraag
 2. Vorm de hypothesis
 3. Test de hypothesis
