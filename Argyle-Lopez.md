@@ -1,8 +1,8 @@
-**persoonlijke pagina van Argyle Lopez**
+*persoonlijke pagina van Argyle Lopez*
 
-**#  Ontwerpen dag 1 **
+# Ontwerpen dag 1
 
-** Convergeren **
+* Convergeren *
 uitslapen - vroeg opstaan 
 veel huiswerk - niks te doen 
 arm - rijk
