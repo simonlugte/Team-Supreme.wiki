@@ -158,6 +158,7 @@ zorg er voor dat je toelicht wat je moet toelichten en leg uit hoe je er voor ga
 
 •laat zien met een video dat de menselijke maat van toepassing is op drones:
 
+(link: http://qz.com/457748/fpv-national-drone-racing-championship/) tweede filmpje. 
 
 
 
