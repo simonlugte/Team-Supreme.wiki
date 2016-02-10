@@ -39,27 +39,24 @@ Is dit een gecontroleerd experiment (die van die bonenplant)? Nee, er was meer d
 Er moet een duidelijke OORZAAK > GEVOLG relatie zijn met je gecontroleerd experiment door je ONAFHANKELIJKE VARIABELE.
 
 # Toepasselijkheid van menselijke maat op drones #7
-Beschrijf aspecten waarin menselijke maat niet van toepassing is op drones
-1. Een drone/robot kan niet gewaarworden, dus hij maakt zelf geen besluit.``
+### Beschrijf aspecten waarin menselijke maat niet van toepassing is op drones
+1. Een drone/robot kan niet gewaarworden, dus hij maakt zelf geen besluit.
 2. Een drone/robot moet gehoorzamen aan de persoon welke hem geprogrammeerd heeft en wijkt niet af van het script.
 3. Een drone/robot heeft geen gevoeligheid voor geur of gevaar.
 4. Een drone/robot heeft geen bewustzijn.
 5. Een drone/robot heeft geen perceptie maar registreert of neemt iets waar.
 6. Er is geen output zonder input.
 
-Beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones
+### Beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones
 1. Reageren op prikkels
 2. Situatie afhankelijke afwegingen / keuzes maken
 3. Dingen opslaan en herkennen / leren van ervaringen
 4. Doel voor ogen nemen en deze zien te behalen
 5. Hebben een beperkt energieniveau
 
-Welke aspecten ga je als team inzetten in de volgende ontwerpcyclus. Waarom wel of niet?
+### Welke aspecten ga je als team inzetten in de volgende ontwerpcyclus. Waarom wel of niet?
 
-Definition of done
-gebruik de termen: gewaarwording, perceptie, sensorische input, registratie/meten
-registreer de teamaspecten op je Wiki van je team
-
+### Samenvatting van de les
 Elk apparaat kan gewaarworden (waarnemen/registreren). De (simulatie) besluitvorming ervan niet.
 
 1) Waarnemen als ontwerptool voor cmd'ers: fysieke ruimte vs. mentale ruimte
@@ -72,10 +69,4 @@ In het voorbeeld hierboven zie je twee lijnen welke even lang zijn. Perceptueel 
 
 De human-centered designer richt zich op de fysieke ruimte, je hebt namelijk (bijna) altijd een interface nodig waar je de gebruiker aan bloot stelt. De mens staat hierbij centraal, hier maak je de interface voor. Hoe moet je nu kijken naar gedrag en eigenschappen om een juist experiment uit te voeren? Je moet hierbij kijken naar het mentale model en de fysieke ruimte meer los laten.
 
-Het concept staat vaak centraal en in de eindfase worden er pas A-B testen gedaan. Kijk naar het gedrag van je gebruikers, zet dat centraal, in plaats van dat je je zo richt op het conceptuele  deel.
-
-Door de context beter te begrijpen kun je je beter richten op je gecontroleerd experiment, omdat je de omgevingsfactoren beter begrijpt.
-
-Als je kijkt naar sensoren voor Arduino, dan zijn het over het algemeen afgeleide van (functies van) organen van het menselijk lichaam.
-
-Ik probeer jullie denk kader te verruimen, niet te omsluiten.
+Het concept staat vaak centraal en in de eindfase worden er pas A-B testen gedaan. Kijk naar het gedrag van je gebruikers, zet dat centraal, in plaats van dat je je zo richt op het conceptuele  deel. Door de context beter te begrijpen kun je je beter richten op je gecontroleerd experiment, omdat je de omgevingsfactoren beter begrijpt. Als je kijkt naar sensoren voor Arduino, dan zijn het over het algemeen afgeleide van (functies van) organen van het menselijk lichaam. Ik probeer jullie denk kader te verruimen, niet te omsluiten.
