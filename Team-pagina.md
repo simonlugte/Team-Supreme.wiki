@@ -22,7 +22,7 @@ Buisman github opdrachten: https://github.com/buimf/ubipsych/issues/
 Arduino link: http://www.gearbest.com/development-boards/pp_211519.html 
 
 --------------------------------------------------------------------------------------------------------------------------
-**Testfase**
+# Testfase
 
 The scientific method filmpje:
 Bij gecontroleerd experimenteren “observeer” je als eerste een bepaalde situatie om een probleem vast te stellen. Als voorbeeld in het filmpje wordt gebruikt dat 1 plant groter is dan de ander (sneller groeit).
