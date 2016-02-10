@@ -20,9 +20,9 @@ Denk aan een hardloopwedstrijd waarin alle lopers beginnen op hetzelfde punt op 
 
 ##### Wat hebben variabelen te maken met een gecontroleerd en fair experiment? 
 Er zijn drie verschillende variabelen: 
-a. independent (manipulated) variable - IV [onafhankelijke variabel] “THE CAUSE” wat verander ik met opzet (de oorzaak)
-b. dependent (responding) variable - DV [afhankelijke variabel] “THE EFFECT” wat gebeurt er wanneer a. wordt aangepast? wat is het effect?
-c. control variables - CV [constants] “CONSTANTS” welke andere variabele(n) kunnen zich bemoeien met het experiment?
+###### a. independent (manipulated) variable - IV [onafhankelijke variabel] “THE CAUSE” wat verander ik met opzet (de oorzaak)
+######b. dependent (responding) variable - DV [afhankelijke variabel] “THE EFFECT” wat gebeurt er wanneer a. wordt aangepast? wat is het effect?
+######c. control variables - CV [constants] “CONSTANTS” welke andere variabele(n) kunnen zich bemoeien met het experiment?
 
 Wat betekent variabele? Wat zijn deze drie type variabelen in een gecontroleerd experiment? Welke vragen moet ik stellen wanneer ik elke variabele probeer vast te stellen?
 
