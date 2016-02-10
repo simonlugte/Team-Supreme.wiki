@@ -16,7 +16,9 @@ Denk aan een hardloopwedstrijd waarin alle lopers beginnen op hetzelfde punt op 
 
 Waar is hier de variabele? De variabele is hierbij de hardloper zelf; omdat elke hardloper een eigen snelheid heeft.
 
-Er is een oorzaak en gevolg in een hardlooprace oorzaak: de oorzaak is de renner zijn capaciteit om hard te (kunnen) lopen en dit zorgt voor een variabele; de tijd. gevolg: de renner zijn tijd.
+Er is een oorzaak en gevolg in een hardlooprace oorzaak: 
+1. De oorzaak is de renner zijn capaciteit om hard te (kunnen) lopen en dit zorgt voor een variabele; de tijd. 
+2. Het gevolg: de renner zijn tijd.
 
 Wat hebben variabelen te maken met een gecontroleerd en fair experiment? er zijn drie verschillende variabelen: a. independent (manipulated) variable - IV [onafhankelijke variabel] “THE CAUSE” wat verander ik met opzet (de oorzaak)
 
