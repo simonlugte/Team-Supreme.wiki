@@ -1,4 +1,4 @@
-Dit is de persoonlijke pagina van Simon Lugte:
+**Dit is de persoonlijke pagina van Simon Lugte**
 
 Belangrijke punten Raoul:
 - Kritsche reflecteren verslag. 
@@ -7,11 +7,12 @@ Belangrijke punten Raoul:
 Flow - consequent - context van experiment - opbouw maken van elke dag. 
 
 
-Prototype sprint:
+**Prototype sprint:**
 In de eerste sprint hebben wij als team een Github aangemaakt voor de onderlingen taken en informatie uitwisseling. Hier hebben wij als team de mogelijkheden van de Edison Robot ontdekt. De Edison kan je door programma's Dingen aanleren . De robot heeft een Buzzer/klap detector, lichtsensor en infrarood. Door de Edison een barcode te laten scannen is hij is staat om bepaalde taken uit voeren. Met de EdWare software voor op de pc is het mogelijk om zelf opdrachten te geven aan de Edison. Door programma's en parcours te bouwen waar de Edsion mee getest kan worden. 
 
+--------------------------------------------------------------------------------------------------------------------------
 
-Test sprint:
+**Test sprint:**
 Nadat wij als team de mogelijkheden van de Edison ontdenkt hadden was het tijd om te testen. In deze spint heb ik geleerd om te kijken waar een gecontroleerd experiment aan moet voldoen. 
 1. Research de onderzoeksvraag
 2. Vorm de Hypothesis
@@ -28,7 +29,7 @@ Maak hypotheses gebaseerd op bewijs. Leg uit hoe de variabelen veranderen en gem
 Tijdens de eerste test hebben wij de Edison een sprintje laten trekken door de line controle uit te voeren. Wij hebben twee robotjes tegen elkaar laten sprinten door een lijn te volgens. Hier heb ik geleerd rekening te houden met een aantal variabele. Namelijk de spartpositie en de afstand waren de constante variabele. Daarnaast moest je ook rekening houden met de dikte van de lijn dit was de afhankelijke variabelen. Want dikker de lijn hoe meer de Edsion moest lezen. Daarnaast moest er ook rekening worden gehouden met de vuil op de wieltjes van de robots. 
 
 
-
+--------------------------------------------------------------------------------------------------------------------------
 
 **Analyse sprint**
 Analyseren: het in kaart brengen van de mate waarin een prototypes door gebruikers in een gegeven praktijkomgeving kan worden gebruikt/ toegepast/ ervaren 
