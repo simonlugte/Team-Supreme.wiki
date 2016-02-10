@@ -4,10 +4,10 @@ Reflectie op ubipsych moet een bepaalde flow hebben een consequente flow of opbo
 
 Scientific method Hoe je een gecontroleerd experiment uitvoert
 
-Research de vraag
-Vorm de hypothesis
-Test de hypothesis
-Analyseer de uitkomsten
+1. Research de vraag
+2. Vorm de hypothesis
+3. Test de hypothesis
+4. Analyseer de uitkomsten
 Een gecontroleerd experiment is een experiment waarin alles constant is behalve 1 variabele dit is ook wel bekend als een ‘fair test’.
 
 VARIABELE = MOGELIJK OM TE VERANDEREN
@@ -20,7 +20,8 @@ Er is een oorzaak en gevolg in een hardlooprace oorzaak:
 1. De oorzaak is de renner zijn capaciteit om hard te (kunnen) lopen en dit zorgt voor een variabele; de tijd. 
 2. Het gevolg: de renner zijn tijd.
 
-Wat hebben variabelen te maken met een gecontroleerd en fair experiment? er zijn drie verschillende variabelen: a. independent (manipulated) variable - IV [onafhankelijke variabel] “THE CAUSE” wat verander ik met opzet (de oorzaak)
+Wat hebben variabelen te maken met een gecontroleerd en fair experiment? er zijn drie verschillende variabelen: 
+a. independent (manipulated) variable - IV [onafhankelijke variabel] “THE CAUSE” wat verander ik met opzet (de oorzaak)
 
 b. dependent (responding) variable - DV [afhankelijke variabel] “THE EFFECT” wat gebeurt er wanneer a. wordt aangepast? wat is het effect?
 
