@@ -48,11 +48,11 @@ Beschrijf aspecten waarin menselijke maat niet van toepassing is op drones
 6. Er is geen output zonder input.
 
 Beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones
-1. Sensoren binnen een drone/robot
-2. Embodyment en propositie 
-3. 
-4. 
-5. 
+1. Reageren op prikkels
+2. Situatie afhankelijke afwegingen / keuzes maken
+3. Dingen opslaan en herkennen / leren van ervaringen
+4. Doel voor ogen nemen en deze zien te behalen
+5. Hebben een beperkt energieniveau
 
 Welke aspecten ga je als team inzetten in de volgende ontwerpcyclus. Waarom wel of niet?
 
