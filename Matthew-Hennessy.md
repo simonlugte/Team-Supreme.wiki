@@ -8,7 +8,7 @@
 3. Test de hypothesis
 4. Analyseer de uitkomsten
 
-####### Een gecontroleerd experiment is een experiment waarin alles constant is behalve 1 variabele. Dit staat ook wel bekend als een ‘fair test’.
+###### Een gecontroleerd experiment is een experiment waarin alles constant is behalve één variabele. Dit staat ook wel bekend als een ‘fair test’.
 
 VARIABELE = MOGELIJK OM TE VERANDEREN
 
