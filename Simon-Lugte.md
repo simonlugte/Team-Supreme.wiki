@@ -1,11 +1,12 @@
 **Dit is de persoonlijke pagina van Simon Lugte**
 
-Belangrijke punten Raoul:
+Belangrijke punten Raul:
 - Kritsche reflecteren verslag. 
 - Wat heb je nu geleerd wat zijn de belangrijskte begrippen. 
 - Hoe vertel je je experiment in eigen woorden. 
 Flow - consequent - context van experiment - opbouw maken van elke dag. 
 
+--------------------------------------------------------------------------------------------------------------------------
 
 **Prototype sprint:**
 In de eerste sprint hebben wij als team een Github aangemaakt voor de onderlingen taken en informatie uitwisseling. Hier hebben wij als team de mogelijkheden van de Edison Robot ontdekt. De Edison kan je door programma's Dingen aanleren . De robot heeft een Buzzer/klap detector, lichtsensor en infrarood. Door de Edison een barcode te laten scannen is hij is staat om bepaalde taken uit voeren. Met de EdWare software voor op de pc is het mogelijk om zelf opdrachten te geven aan de Edison. Door programma's en parcours te bouwen waar de Edsion mee getest kan worden. 
@@ -32,14 +33,14 @@ Tijdens de eerste test hebben wij de Edison een sprintje laten trekken door de l
 --------------------------------------------------------------------------------------------------------------------------
 
 **Analyse sprint**
-Analyseren: het in kaart brengen van de mate waarin een prototypes door gebruikers in een gegeven praktijkomgeving kan worden gebruikt/ toegepast/ ervaren 
+het in kaart brengen van de mate waarin een prototypes door gebruikers in een gegeven praktijkomgeving kan worden gebruikt/ toegepast/ ervaren 
 
 Testen: supposing is good finding out yourself is beter. 
 
-Edsion methafor voor mens. Waar zit dan de overeenkomsten? Hij heeft gedrag want reageert dingen. Hij heeft input en output. Alles wat met armen en benen wordt gedaan is motorisch. Motoriek - propioceptie = lichamelijke gewaarwording 
+Edsion methafor voor mens. Waar zit dan de overeenkomsten? "Hij heeft gedrag want reageert dingen." Hij heeft input en output. Alles wat met armen en benen wordt gedaan is motorisch. Motoriek - propioceptie = lichamelijke gewaarwording 
 
 Camera rastert de omgeving, en noteerd de omgeving en registreed de omgeving. Hij meet iets om zich heen. 
-Hij zet dat stukje van omgeving over in pixels in meetingen. 
+Hij zet dat stukje van omgeving over in pixels in meetingen. Perceptie is het oog en waarneming is de camera.
 
 Groot verschil tussen registreren en perceptie. 
 
@@ -48,12 +49,12 @@ Test: persoon ik donkere kamer moet ja zeggen als je licht aangaat. Hij neemt wa
 
 Als gewaarborgd ben je aan het registreren. Dan meet je de omgeving. 
 
-Wat zijn de essentiële aspecten die ons mensen maken?
+Wat zijn de essentiële aspecten die ons mens maken?
 
 2 verhaallijnen
 1) waarnemen als ontwerptool fysieke ruimte vs mentale ruimte. (Mentaal concept model)
 2) op zoek naar menselijke maar. Neuro-ethologie versus human centerd design. 
-(Neuro ethologie staat het gedrag centraal) (human centerd staat de interactie centraal. 
+(Neuro ethologie staat het gedrag centraal) (human centerd staat de interactie centraal)
 
 Vb lijnen: welke is langer veel mensen zouden zeggen bij lijn B op gevoel. Want die ziet er langer uit maar als je gaat meten weet je dat ze even lang zijn. 
 
