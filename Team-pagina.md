@@ -26,7 +26,7 @@ Arduino link: http://www.gearbest.com/development-boards/pp_211519.html
 
 De prototypefase was de eerste sprint die wij als team gestart zijn. Aller eerst hebben wij een Github account aangemaakt met daarbij een teampagina en individuele pagina's. Op deze pagina gaan alle ondervonden inzichten in kaart brengen en op onze persoonlijke pagina's gaan wij reflecteren. In deze eerste sprint hebben wij de Edison Robot ontdekt. Als team hebben wij onderzoek gedaan naar de mogelijkheden van prototyping in combinatie met de Edison. Wij hebben de volgende elementen van de Edison onderzocht:
 
-## Wat zijn de Inputs:
+### Wat zijn de Inputs:
 Sensors and inputs
 
 Obstacle detection: Infrared using 2 IR LEDs (front left and right) and IR receiver module (doubles as IR receiver)
@@ -43,7 +43,7 @@ Sound sensor: Piezo transducer (doubles as sounder)
 
 Bron: https://meetedison.com/technical/
 
-## Wat zijn de outputs:
+### Wat zijn de outputs:
 Drive: Differential drive system
 
 Infrared data comms: 2 infrared LEDs (double as obstacle detection sensor)
@@ -55,14 +55,14 @@ Edison has two red LED lights at the front
 
 Bron: https://meetedison.com/technical/
 
-## Programmeren: 
+### Programmeren: 
 Edison is programmed using EdWare, an icon based graphical programming language. Programs are downloaded to Edison using the EdComm cable. The EdComm cable plugs into the computer's headphone jack and carries a pulsed audio signal to a high efficiency LED. The LED converts the pulsed audio signal into light that is received by Edison's line tracker phototransistor and loads the program into the processor. Bron: https://meetedison.com/technical/
 
 Programmable 
 Edison is programmed using EdWare, a drag and drop graphical programming language that is easy to learn. EdWare is free and open source and works on Windows, Mac and Linux computers.
 Bron: https://meetedison.com/what-can-edison-do/
 
-## Waarneembare gedragingen:
+### Waarneembare gedragingen:
 
 Klappen
 Tekenen
