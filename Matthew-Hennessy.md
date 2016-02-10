@@ -22,16 +22,19 @@ Er is een oorzaak en gevolg in een hardlooprace oorzaak:
 
 Wat hebben variabelen te maken met een gecontroleerd en fair experiment? er zijn drie verschillende variabelen: 
 a. independent (manipulated) variable - IV [onafhankelijke variabel] “THE CAUSE” wat verander ik met opzet (de oorzaak)
-
 b. dependent (responding) variable - DV [afhankelijke variabel] “THE EFFECT” wat gebeurt er wanneer a. wordt aangepast? wat is het effect?
-
 c. control variables - CV [constants] “CONSTANTS” welke andere variabele(n) kunnen zich bemoeien met het experiment?
 
 Wat betekent variabele? Wat zijn deze drie type variabelen in een gecontroleerd experiment? Welke vragen moet ik stellen wanneer ik elke variabele probeer vast te stellen?
 
 In een hardloopwedstrijd, wat zijn dan de drie [a. onafhankelijk, b. afhankelijk en c. constants] variabele geweest?
 
-a. “THE CAUSE” [onafhankelijk]: de hardloper b. “THE EFFECT” [afhankelijk van de hardloper]: de tijd c. “CONSTANTS” [wat zijn de constante factoren]: alles behalve de hardloperExperimentele vraag: “Does the amount of water effect the height of a bean plant?” Hypothesis: “If there is an increase in the amount of water, then there will be an increase in the height of the bean plant.”
+a. “THE CAUSE” [onafhankelijk]: de hardloper 
+b. “THE EFFECT” [afhankelijk van de hardloper]: de tijd 
+c. “CONSTANTS” [wat zijn de constante factoren]: alles behalve de hardloper
+
+Experimentele vraag: “Does the amount of water effect the height of a bean plant?” 
+Hypothesis: “If there is an increase in the amount of water, then there will be an increase in the height of the bean plant.”
 
 Ontwerp een gecontroleerd experiment 1. identificeer het a. onafhankelijke (gemanipuleerde > “DE OORZAAK”) variabele 2. identificeer het b. afhankelijke (responding > “HET EFFECT”) variabele 3. identificeer de constante factoren
 
