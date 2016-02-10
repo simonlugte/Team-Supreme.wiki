@@ -40,7 +40,7 @@ Er moet een duidelijke OORZAAK > GEVOLG relatie zijn met je gecontroleerd experi
 
 # Toepasselijkheid van menselijke maat op drones #7
 Beschrijf aspecten waarin menselijke maat niet van toepassing is op drones
-1. Een drone/robot kan niet gewaarworden, dus hij maakt zelf geen besluit.
+1. Een drone/robot kan niet gewaarworden, dus hij maakt zelf geen besluit.``
 2. Een drone/robot moet gehoorzamen aan de persoon welke hem geprogrammeerd heeft en wijkt niet af van het script.
 3. Een drone/robot heeft geen gevoeligheid voor geur of gevaar.
 4. Een drone/robot heeft geen bewustzijn.
