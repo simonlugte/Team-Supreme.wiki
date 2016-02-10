@@ -29,3 +29,47 @@ Tijdens de eerste test hebben wij de Edison een sprintje laten trekken door de l
 
 
 
+
+**Analyse sprint**
+Analyseren: het in kaart brengen van de mate waarin een prototypes door gebruikers in een gegeven praktijkomgeving kan worden gebruikt/ toegepast/ ervaren 
+
+Testen: supposing is good finding out yourself is beter. 
+
+Edsion methafor voor mens. Waar zit dan de overeenkomsten? Hij heeft gedrag want reageert dingen. Hij heeft input en output. Alles wat met armen en benen wordt gedaan is motorisch. Motoriek - propioceptie = lichamelijke gewaarwording 
+
+Camera rastert de omgeving, en noteerd de omgeving en registreed de omgeving. Hij meet iets om zich heen. 
+Hij zet dat stukje van omgeving over in pixels in meetingen. 
+
+Groot verschil tussen registreren en perceptie. 
+
+
+Test: persoon ik donkere kamer moet ja zeggen als je licht aangaat. Hij neemt waar en heeft besef en maak een oordeel over de waarnemen. Bij perceptie zit het beseffen van de mensen Erik verwerkt. Daar volgt dan een besluitvorming op. 
+
+Als gewaarborgd ben je aan het registreren. Dan meet je de omgeving. 
+
+Wat zijn de essentiële aspecten die ons mensen maken?
+
+2 verhaallijnen
+1) waarnemen als ontwerptool fysieke ruimte vs mentale ruimte. (Mentaal concept model)
+2) op zoek naar menselijke maar. Neuro-ethologie versus human centerd design. 
+(Neuro ethologie staat het gedrag centraal) (human centerd staat de interactie centraal. 
+
+Vb lijnen: welke is langer veel mensen zouden zeggen bij lijn B op gevoel. Want die ziet er langer uit maar als je gaat meten weet je dat ze even lang zijn. 
+
+vanuit het mentale concept denken naar het gedrag kijken. Hoe doe je dat? Onderzoek gedrag moet centraal staan. Observatie wat voor handelingen komen terug. Dan noteren de context vanderenen en dan weer meten. 
+
+
+Je kunt de wereld niet waarnemen zoals die daadwerkelijk is. Gecontroleerd experiment eperih testen 
+
+De menselijke maar wordt voor een groot deel bepaald door selecteren, organiseren en interpreteren en zintuiglijke prikkels. 
+
+Sensorische modaliteiten 
+Zien / horen / ruiken / proeven / voelen
+
+
+
+
+
+
+
+
