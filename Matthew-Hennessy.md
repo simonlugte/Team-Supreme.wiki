@@ -1,6 +1,8 @@
 # Vertel in eigen woorden het verhaal van gecontroleerd experimenteren #9
 
-### Scientific method Hoe je een gecontroleerd experiment uitvoert
+### Scientific method 
+
+##### Hoe voer je een gecontroleerd experiment uit?
 1. Research de vraag
 2. Vorm de hypothesis
 3. Test de hypothesis
