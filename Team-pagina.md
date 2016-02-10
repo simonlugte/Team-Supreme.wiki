@@ -154,6 +154,9 @@ zorg er voor dat je toelicht wat je moet toelichten en leg uit hoe je er voor ga
 
 **Analyse sprint**
 
+(aanvullen aantekeningen)
+
+•laat zien met een video dat de menselijke maat van toepassing is op drones:
 
 
 
