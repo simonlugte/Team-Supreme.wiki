@@ -27,25 +27,25 @@
 boodschappen kopen - weg gooien
 
 ### twintig vragen voor de doelgroep
-waar doe je boodschappen?
-hoe vaak doe je boodschappen?
-Hoe veel geld geef je er aan uit
-hoe vaak kook je
-hoe vaak bestel je
-gooi je veel eten weg
-hoe veel gooi je weg
-vind je het zonde om het weg te gooien
-laat je eten buiten de koelkast staan
-vergeet je dat je bepaalde producten hebt gekocht
-boeit het je niet dat je het weg moet gooien
-hoeveel procent  denk je van je eten weg te gooien
-zou je iets aan je weg gooi gedrag willen veranderen? 
-wat zou je denk je helpen met dit probleem?
-voor hoe veel gooi je ongeveer weg?
-hoe vaak gooi jij je vuilnis per week weg
-moet je ver lopen om het weg te gooien
-vind je het vervelend om je vuilnis weg te gooien?
-wat vind je er vervelend aan?
-waarom vind je dit vervelend
-wat zouden wij er aan kunnen doen dat het minder vervelend word?
-wat heb je daar voor nodig?
+1. waar doe je boodschappen?
+2. hoe vaak doe je boodschappen?
+3. Hoe veel geld geef je er aan uit
+4. hoe vaak kook je
+5. hoe vaak bestel je
+6. gooi je veel eten weg
+7. hoe veel gooi je weg
+8. vind je het zonde om het weg te gooien
+9. laat je eten buiten de koelkast staan
+10. vergeet je dat je bepaalde producten hebt gekocht
+11. boeit het je niet dat je het weg moet gooien
+12. hoeveel procent  denk je van je eten weg te gooien
+13. zou je iets aan je weg gooi gedrag willen veranderen? 
+14. wat zou je denk je helpen met dit probleem?
+15. voor hoe veel gooi je ongeveer weg?
+16. hoe vaak gooi jij je vuilnis per week weg
+17. moet je ver lopen om het weg te gooien
+18. vind je het vervelend om je vuilnis weg te gooien?
+19. wat vind je er vervelend aan?
+20. waarom vind je dit vervelend
+21. wat zouden wij er aan kunnen doen dat het minder vervelend word?
+22. wat heb je daar voor nodig?
