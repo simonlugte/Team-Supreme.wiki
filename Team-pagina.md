@@ -256,3 +256,8 @@ Flow 5: Je doet regelmatig boodschappen maar neemt vaak dingen mee naar huis wel
 
 Oplossing: Van alle verpakkingen die je aankoopt, lees je thuis de barcode opnieuw in op een apparaat. Het apparaat herkent het product en slaat de datum van aankoop op, vervolgens voer je de THT in. Ook geeft het apparaat weer welke producten je wanneer en voor de hoeveelste keer hebt weggegooid om je zo bewuster te maken van je aankopen.
 
+
+--------------------------------------------------------------------------------------------------------------------------
+
+# Prototype sprint 2
+
