@@ -261,3 +261,5 @@ Oplossing: Van alle verpakkingen die je aankoopt, lees je thuis de barcode opnie
 
 # Prototype sprint 2
 
+In welke situatie kies je voor een Q Edison, in welke voor een Arduino-gebaseerde oplossing? 
+
