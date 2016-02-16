@@ -1,4 +1,5 @@
-Dit wordt onze teampagina. Hier gaan wij vertellen wat wij gaan doen aankomende weken. 
+Welkom op onze team Supreme pagina. Op deze pagina gaan wij onze bevinden en inzichten bijhouden. Elke week doorlopen wij twee sprints. Wij beginnen op dinsdag met de Prototype sprint, vervolgens gaan wij door naar de test sprint. Op donderdag doorlopen wij de Analyse sprint, vervolgens sluiten wij af met de Ontwerp sprint. 
+
 Ons team bestaat uit de volgende leden:
 
 [Simon Lugte](https://github.com/simonlugte/Team-Supreme/wiki/Simon-Lugte)
@@ -11,9 +12,7 @@ Ons team bestaat uit de volgende leden:
 
 [Argyle Lopez](https://github.com/simonlugte/Team-Supreme/wiki/Argyle-Lopez)
 
-
 [Edison handleiding ](https://github.com/simonlugte/Team-Supreme/wiki/Edison-handleiding)
-
 
 Link opdracht:  http://prototyping.cmd.hro.nl/lesmateriaal/ubicom/index.html
 
@@ -22,11 +21,11 @@ Buisman github opdrachten: https://github.com/buimf/ubipsych/issues/
 Arduino link: http://www.gearbest.com/development-boards/pp_211519.html 
 
 --------------------------------------------------------------------------------------------------------------------------
-# Prototypefase
+# Prototype sprint 1:
 
 De prototypefase was de eerste sprint die wij als team gestart zijn. Aller eerst hebben wij een Github account aangemaakt met daarbij een teampagina en individuele pagina's. Op deze pagina gaan alle ondervonden inzichten in kaart brengen en op onze persoonlijke pagina's gaan wij reflecteren. In deze eerste sprint hebben wij de Edison Robot ontdekt. Als team hebben wij onderzoek gedaan naar de mogelijkheden van prototyping in combinatie met de Edison. Wij hebben de volgende elementen van de Edison onderzocht:
 
-### Wat zijn de Inputs:
+## Wat zijn de Inputs:
 Sensors and inputs
 
 Obstacle detection: Infrared using 2 IR LEDs (front left and right) and IR receiver module (doubles as IR receiver)
@@ -43,7 +42,7 @@ Sound sensor: Piezo transducer (doubles as sounder)
 
 Bron: https://meetedison.com/technical/
 
-### Wat zijn de outputs:
+## Wat zijn de outputs:
 Drive: Differential drive system
 
 Infrared data comms: 2 infrared LEDs (double as obstacle detection sensor)
@@ -55,48 +54,40 @@ Edison has two red LED lights at the front
 
 Bron: https://meetedison.com/technical/
 
-### Programmeren: 
+## Programmeren: 
 Edison is programmed using EdWare, an icon based graphical programming language. Programs are downloaded to Edison using the EdComm cable. The EdComm cable plugs into the computer's headphone jack and carries a pulsed audio signal to a high efficiency LED. The LED converts the pulsed audio signal into light that is received by Edison's line tracker phototransistor and loads the program into the processor. Bron: https://meetedison.com/technical/
 
 Programmable 
 Edison is programmed using EdWare, a drag and drop graphical programming language that is easy to learn. EdWare is free and open source and works on Windows, Mac and Linux computers.
 Bron: https://meetedison.com/what-can-edison-do/
 
-### Waarneembare gedragingen:
+## Waarneembare gedragingen:
+* Klappen
+* Tekenen
+* Printen
+* Testen
+* Uitvinden
+* Uitzoeken
+* Opzoeken
+* Overleggen
+* Samenwerken
+* Afstellen
+* Programmeren
+* Licht spelen
+* Installeren
+* Kennis delen
+* Inzichten bespreken
+* Denken
+* Samenstellen
+* Ontdekken
+* Aansturen
+* Taken verdelen
 
-Klappen
-Tekenen
-Printen
-Testen
-Uitvinden
-Uitzoeken
-Opzoeken
-Overlegen
-Samenwerken
-Afstellen
-Programmeren
-Licht spelen
-Installeren
-Kennis delen
-Inzichten bespreken
-Denken
-Samenstellen
-Ontdekken
-Aansturen
-Taken verdelen
+--------------------------------------------------------------------------------------------------------------------------
 
+# Test sprint 1:
 
-
-
-
-
-
-
-
-
-# Testfase
-
-The scientific method filmpje:
+## The scientific method filmpje:
 Bij gecontroleerd experimenteren “observeer” je als eerste een bepaalde situatie om een probleem vast te stellen. Als voorbeeld in het filmpje wordt gebruikt dat 1 plant groter is dan de ander (sneller groeit).
 
 Vervolgens ga je een hypothese opstellen om te kijken hoe je een probleem kan oplossen, in dit geval het laten groeien van de kleinere plant.
@@ -107,8 +98,7 @@ Uiteindelijk ga je de resultaten van de testen noteren en kijken welke methode h
 
 The episode describes the scientific method and illustrates each of the phases that compose it. The main character observes the phenomenon that is going to be analysed —the growth of two plants—, and develops a hypothesis. Together with the rest of characters, he designs an experiment to prove the hypothesis. The episode is centred on the experimentation phase, in which each character develops an experiment that leads them to the analysis of results, which is the end of the episode.
 
-
-Test your hyypothesis:
+## Test your hyypothesis:
 Scientific method
 Hoe je een gecontroleerd experiment uitvoert
 
@@ -120,7 +110,7 @@ Hoe je een gecontroleerd experiment uitvoert
 Een gecontroleerd experiment is een experiment waarin alles constant is behalve 1 variabele
 dit is ook wel bekend als een ‘fair test’.
 
-VARIABELE = MOGELIJK OM TE VERANDEREN
+**_VARIABELE = MOGELIJK OM TE VERANDEREN_**
 
 Denk aan een hardloopwedstrijd waarin alle lopers
 beginnen op hetzelfde punt
@@ -170,10 +160,10 @@ Nee, er was meer dan 1 a. onafhankelijke variabele.
 
 Er moet een duidelijke OORZAAK > GEVOLG relatie zijn met je gecontroleerd experiment door je ONAFHANKELIJKE VARIABELE.
 
+
 Test video 1
 
-
-**Science guide**
+## Science guide
 definieer variabelen en definieer het probleem 
 
 Maak hypotheses gebaseerd op bewijs 
@@ -226,7 +216,7 @@ zorg er voor dat je toelicht wat je moet toelichten en leg uit hoe je er voor ga
 
 --------------------------------------------------------------------------------------------------------------------------
 
-**Analyse sprint**
+# Analyse sprint 1:
 
 (aanvullen aantekeningen)
 
@@ -235,6 +225,18 @@ zorg er voor dat je toelicht wat je moet toelichten en leg uit hoe je er voor ga
 (link: http://qz.com/457748/fpv-national-drone-racing-championship/) tweede filmpje. 
 
 --------------------------------------------------------------------------------------------------------------------------
+
+## 20 gezamenlijke vragen voor de doelgroep: De gekozen overgang voedsel weggooien en beseffen wat er in je koelkast ligt.
+
+
+
+
+
+
+
+
+--------------------------------------------------------------------------------------------------------------------------  
+
 
 Flow 1: Je loopt in de supermarkt en je moet/wilt gericht boodschappen doen. Door alle aanbiedingen en reclames ga je met meer naar huis dan nodig is. 
 
