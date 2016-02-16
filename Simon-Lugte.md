@@ -8,9 +8,7 @@ Flow - consequent - context van experiment - opbouw maken van elke dag.
 
 --------------------------------------------------------------------------------------------------------------------------
 
-Belangrijke punten .....
-- 
-
+Belangrijke punten ....
 
 **Prototype sprint:**
 In de eerste sprint hebben wij als team een Github aangemaakt voor de onderlingen taken en informatie uitwisseling. Hier hebben wij als team de mogelijkheden van de Edison Robot ontdekt. De Edison kan je door programma's Dingen aanleren . De robot heeft een Buzzer/klap detector, lichtsensor en infrarood. Door de Edison een barcode te laten scannen is hij is staat om bepaalde taken uit voeren. Met de EdWare software voor op de pc is het mogelijk om zelf opdrachten te geven aan de Edison. Door programma's en parcours te bouwen waar de Edsion mee getest kan worden. 
@@ -100,7 +98,7 @@ Bij deze casus heb ik een aantal vragen opgesteld voor de doelgroep: studenten.
 * Doe je op verschillende momenten in week boodschappen? Zo ja ligt dat aan de producten?
 * Zou je gebruik maken van diensten die het boodschappen doen en het eten gemakkelijker maakt en je daar geld mee bespaart? 
 
-
-
-
+--------------------------------------------------------------------------------------------------------------------------
+# Prototype sprint 2
+Om de Q-Edison en de Arduino tegelijkertijd het led lampje te laten knipperen moet je variabelen op elkaar afstemmen. Hierdoor kan je de snelheid van het lampje bepalen. 
 
