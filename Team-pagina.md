@@ -234,3 +234,25 @@ zorg er voor dat je toelicht wat je moet toelichten en leg uit hoe je er voor ga
 
 (link: http://qz.com/457748/fpv-national-drone-racing-championship/) tweede filmpje. 
 
+--------------------------------------------------------------------------------------------------------------------------
+
+Flow 1: Je loopt in de supermarkt en je moet/wilt gericht boodschappen doen. Door alle aanbiedingen en reclames ga je met meer naar huis dan nodig is. 
+
+Oplossing: Een apparaat/app die de aanbiedingen van de desbetreffende winkel laat zien waardoor je van te voren de aanbiedingen weet. 
+
+Flow 2: Je koelkast zit vol eten en drinken hierdoor verlies je het overzicht van wat wel of niet over datum is, waardoor de kans ontstaat dat je producten moet weg gooien. 
+
+Oplossing: Een apparaat/app die bijhoudt wat je in je koelkast hebt en een melding geeft wanneer iets bijna over datum is. 
+
+Flow 3: Je hebt honger en wilt van alles eten en of kopen. Met dit gevoel loop je door de supermarkt en koopt onnodig veel eten en drinken. 
+
+Oplossing: Eerst eten voordat je boodschappen gaat doen.
+
+Flow 4: Je gooit regelmatig na maaltijden (veel) eten weg en je raakt je ervan bewust dat het je veel geld kost op maandelijkse basis. Het inschatten van hoeveelheden voor een te bereiden maaltijd voor het juiste aantal personen vind je lastig en je weet niet hoe je hier mee om moet gaan.
+
+Oplossing: 
+
+Flow 5: Je doet regelmatig boodschappen maar neemt vaak dingen mee naar huis welke je uiteindelijk niet gebruikt of aanbreekt en verspilt. Dit voornamelijk omdat het over de datum raakt.
+
+Oplossing: Van alle verpakkingen die je aankoopt, lees je thuis de barcode opnieuw in op een apparaat. Het apparaat herkent het product en slaat de datum van aankoop op, vervolgens voer je de THT in. Ook geeft het apparaat weer welke producten je wanneer en voor de hoeveelste keer hebt weggegooid om je zo bewuster te maken van je aankopen.
+
