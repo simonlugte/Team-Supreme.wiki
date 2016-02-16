@@ -228,8 +228,26 @@ zorg er voor dat je toelicht wat je moet toelichten en leg uit hoe je er voor ga
 
 ## 20 gezamenlijke vragen voor de doelgroep: De gekozen overgang voedsel weggooien en beseffen wat er in je koelkast ligt.
 
+Vragen:
 
-
+* Hoe veel consumptiemiddelen gooi je weg?
+* Wat voor type consumptiemiddelen gooi je weg?
+* Vinden je zonden om voedsel weg te gooien?
+* Gooi je voedsel weg als het over datum is?
+* Blijven er vaak consumptiemiddelen in huis liggen waar van de huisbaar datum verstrijkt?
+* Bewaar je restjes voedsel?
+* Hoe veel geld geef je uit aan boodschappen?
+* Ben je bewust wat je in je koelkast/voorraad kast ligt?
+* Vries je voedsel in?
+* Hoe vaak doe je boodschappen?
+* Hoeveel eten denk je dat je weg gooit?
+* Vergeten dat je boodschappen hebt gekocht?
+* Zou je iets aan je weg gooi gedrag willen veranderen?
+* Zou je hulpmiddelen willen gebruiken bij boodschappen doen en het weggooien?
+* Koop je impuls consumptiemiddelen?
+* Koop je consumptiemiddelen die je daar na niet meer gebruikt?
+* Plan je consumptiemiddelen inkopen?
+* Wat doe je met consumptiemiddelen die over blijven na het bereiden?
 
 
 
