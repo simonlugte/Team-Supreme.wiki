@@ -307,9 +307,9 @@ void loop() {
 2) Door de delay op te voeren kan je de LED lampjes sneller laten knipperen.
 3) Morse code:
 //Define the LED Pin
-#define PIN_OUT        9
+define PIN_OUT        9
 //Define unit length in ms
-#define UNIT_LENGTH    250
+define UNIT_LENGTH    250
 //Build a struct with the morse code mapping
 static const struct {const char letter, *code;} MorseMap[] =
 {
