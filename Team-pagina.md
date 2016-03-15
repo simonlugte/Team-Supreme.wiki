@@ -281,7 +281,248 @@ Oplossing: Van alle verpakkingen die je aankoopt, lees je thuis de barcode opnie
 
 # Prototype sprint 2
 
-In welke situatie kies je voor een Q Edison, in welke voor een Arduino-gebaseerde oplossing? 
-De Q Edison gebruik je als je iets snels en makkelijks wilt laten zien omdat het heel gebruiksvriendelijk is. Je ziet het resultaat ook sneller.
+Tijdens deze sprint hebben wij kennis gemaakt met de Arduino kit. Hier hebben wij geleerd waar alle losse elementen voor gebruikt kunnen worden en hoe je deze kunt gebruiken om een experiment uit te zetten. In welke situatie kies je voor een Q Edison, in welke voor een Arduino-gebaseerde oplossing? De Q Edison gebruik je als je iets snels en makkelijks wilt laten zien omdat het heel gebruiksvriendelijk is. Je ziet het resultaat ook sneller. De Arduino gebruik je wanneer je uitgebreid gaat coderen en componenten aansluit, zoals een drumkit of een muziekinstrument. 
 
-De Arduino gebruik je wanneer je uitgebreid gaat coderen en componenten aansluit, zoals een drumkit of een muziekinstrument.
+De opdrachten tijdens deze sprint: 
+1) Laat de LED knipperen op de Adruino kit en de Q Edison robot.
+2) Laat de LED lapmjes van beide sneller knipperen.
+3) Gebruik de LED lampjes om een morse code uit te zenden.
+4) Hoe kan je de Aruino kit en Q Edison tegelijkertijd laten knipperen.
+5) Welke afweging maak je bij het kiezen van de Ardruino en Q Edsion.
+
+1) CODE knipperen Adruino:
+/ the setup function runs once when you press reset or power the board  
+void setup() {  
+  // initialize digital pin 13 as an output.  
+  pinMode(13, OUTPUT);  
+}  
+// the loop function runs over and over again forever  
+void loop() {  
+  digitalWrite(13, HIGH);   // turn the LED on (HIGH is the voltage level)  
+  delay(1000);              // wait for a second  
+  digitalWrite(13, LOW);    // turn the LED off by making the voltage LOW  
+  delay(1000);              // wait for a second  
+}      
+
+2) Door de delay op te voeren kan je de LED lampjes sneller laten knipperen.
+3) Morse code:
+//Define the LED Pin
+#define PIN_OUT        9
+//Define unit length in ms
+#define UNIT_LENGTH    250
+//Build a struct with the morse code mapping
+static const struct {const char letter, *code;} MorseMap[] =
+{
+	{ 'A', ".-" },
+	{ 'B', "-..." },
+	{ 'C', "-.-." },
+	{ 'D', "-.." },
+	{ 'E', "." },
+	{ 'F', "..-." },
+	{ 'G', "--." },
+	{ 'H', "...." },
+	{ 'I', ".." },
+	{ 'J', ".---" },
+	{ 'K', ".-.-" },
+	{ 'L', ".-.." },
+	{ 'M', "--" },
+	{ 'N', "-." },
+	{ 'O', "---" },
+	{ 'P', ".--." },
+	{ 'Q', "--.-" },
+	{ 'R', ".-." },
+	{ 'S', "..." },
+	{ 'T', "-" },
+	{ 'U', "..-" },
+	{ 'V', "...-" },
+	{ 'W', ".--" },
+	{ 'X', "-..-" },
+	{ 'Y', "-.--" },
+	{ 'Z', "--.." },
+	{ ' ', "     " }, //Gap between word, seven units 
+		
+	{ '1', ".----" },
+	{ '2', "..---" },
+	{ '3', "...--" },
+	{ '4', "....-" },
+	{ '5', "....." },
+	{ '6', "-...." },
+	{ '7', "--..." },
+	{ '8', "---.." },
+	{ '9', "----." },
+	{ '0', "-----" },
+		
+	{ '.', "·–·–·–" },
+	{ ',', "--..--" },
+	{ '?', "..--.." },
+	{ '!', "-.-.--" },
+	{ ':', "---..." },
+	{ ';', "-.-.-." },
+	{ '(', "-.--." },
+	{ ')', "-.--.-" },
+	{ '"', ".-..-." },
+	{ '@', ".--.-." },
+	{ '&', ".-..." },
+};
+void setup()
+{
+  pinMode( PIN_OUT, OUTPUT );
+  digitalWrite( PIN_OUT, LOW );
+}
+void loop()
+{
+  String morseWord = encode( "SOS " );
+    
+  for(int i=0; i<=morseWord.length(); i++)
+  {
+    switch( morseWord[i] )
+    {
+      case '.': //dit
+        digitalWrite( PIN_OUT, HIGH );
+        delay( UNIT_LENGTH );
+        digitalWrite( PIN_OUT, LOW );
+        delay( UNIT_LENGTH );
+          
+        break;
+      case '-': //dah
+        digitalWrite( PIN_OUT, HIGH );
+        delay( UNIT_LENGTH*3 );
+        digitalWrite( PIN_OUT, LOW );
+        delay( UNIT_LENGTH );
+          
+        break;
+      case ' ': //gap
+        delay( UNIT_LENGTH );
+    }
+  }
+}
+String encode(const char *string)
+{
+  size_t i, j;
+  String morseWord = "";
+  
+  for( i = 0; string[i]; ++i )
+  {
+    for( j = 0; j < sizeof MorseMap / sizeof *MorseMap; ++j )
+    {
+      if( toupper(string[i]) == MorseMap[j].letter )
+      {
+        morseWord += MorseMap[j].code;
+        break;
+      }
+    }
+    morseWord += " "; //Add tailing space to seperate the chars
+  }
+  return morseWord;  
+}
+String decode(String morse)
+{
+  String msg = "";
+  
+  int lastPos = 0;
+  int pos = morse.indexOf(' ');
+  while( lastPos <= morse.lastIndexOf(' ') )
+  {    
+    for( int i = 0; i < sizeof MorseMap / sizeof *MorseMap; ++i )
+    {
+      if( morse.substring(lastPos, pos) == MorseMap[i].code )
+      {
+        msg += MorseMap[i].letter;
+      }
+    }
+    lastPos = pos+1;
+    pos = morse.indexOf(' ', lastPos);
+    
+    // Handle white-spaces between words (7 spaces)
+    while( morse[lastPos] == ' ' && morse[pos+1] == ' ' )
+    {
+      pos ++;
+    }
+  }
+  return msg;
+}
+4) Infrarood sensor waarmee de Q Edsion kan worden aangestuurd. 
+5) E Qdison kan gebruikt worden als je bepaalde sensoren wilt meten. Zoals infrarood, geluid, communicatie, LED en detectie sensor. Deze sensoren zijn gemakkelijk te leren en het gebruik is toegankelijk voor jong en oud. Als je een situatie bepaald waar je meerdere sensoren wilt gebruiken is het beter om de arduino te gebruiken. Ardruino beschikt over veel meer verschillende sensoren die los gekocht kunnen worden en zelf kunnen worden toegepast. Als je bijvoorbeeld wat met geluid en muziek wilt doen is het beter om een Arduino toepassing te gebruiken. 
+
+
+Opdracht 2: 
+RobotGeek Light Sensor
+Item #ASM-RG-LIGHT
+$3.95
+This RobotGeek Light Sensor is an analog sensor that will allow you to measure light from your Arduino or other microcontroller. The more light the sensor detects, the higher the your analog port will detect. Each RobotGeek Light Sensor comes with a dual female-female jumper cable so that you can move the light sensor off the board. This makes placing your sensors easier than ever. You can use this sensor to measure the ambient light in a room, or to measure the relative brightness of different sensors. You can even add a laser pointer and make a basic laser-trip wire system! These sensors are also great for basic light-following robots.
+http://www.trossenrobotics.com/robotgeek-light-sensor
+Grove - High Temperature Sensor
+Item #SS-811010001
+$8.90
+Thermocouples are very sensitive, requiring a good amplifier with a cold-compensation reference. The Grove - High Temperature Sensor uses a K type thermocouple for temperature detection, with a Thermistor to detect the ambient temperature, used as a cold-compensation reference. The detectable range of this Sensor is -50℃ to 600℃ (-58ºF to 1112ºF), and the accuracy is rated at ±(2.0% + 2℃).
+http://www.trossenrobotics.com/grove-high-temp-sensor
+RobotGeek Tilt Sensor
+Item #ASM-RG-TILTSEN
+$4.95
+The RobotGeek Tilt Sensor is a fast and flexible way to add an Arduino tilt senor Project. By reading this sensor as a digital input, you can determine if an object the sensor is mounted on tilted or not. This sensor is unique because of the orientation of its ports. Instead of having the tilt switch soldered into the board, there are two 2-pin female ports. This allows you to orient your tilt vertically or horizontally to suit your project best.
+http://www.trossenrobotics.com/robotgeek-tilt-sensor
+Grove - Moisture Sensor
+Item #SS-SEN92355P
+$5.95
+The Grove Moisture Sensor can be used to detect the moisture of soil and/or measure soil humidity. Actually I just made that up, I have no idea if 'soil humidity' is a thing, but this sensor can measure it!
+http://www.trossenrobotics.com/p/grove-moisture-sensor.aspx
+Phidgets IR Reflective Sensor 5mm
+Item #PH-1102
+$6.85
+Based on the QRB1114 this sensor can detect an object at 5mm. It can be used to determine the difference between black (low reflective conditions) and white (high reflective conditions).  Includes 24" Phidget sensor cable.
+http://www.trossenrobotics.com/p/phidgets-IR-relfective-sensor-5mm.aspx
+Phidget Precision Temperature Sensor
+Item #PH-1124
+$15.00
+Temperature sensor with a range of -30°C to +80°C with a typical error of ±0.75°C in the 0°C to 80°C range. Note: The temperature sensor component is rated at -50°C to +150°C, but the other components on the board, the connector and the cable are rated at -30°C to +80°C. A 24" sensor cable is included.
+http://www.trossenrobotics.com/p/phidgets-precision-temperature-sensor.aspx
+Sharp IR Distance Sensor - GP2D12 Alternative (10-80 cm)
+Item #PX-28995
+$12.95
+One of the most favored IR range sensors on the market. Detects distances from 4" to 30" (10cm-80cm).
+http://www.trossenrobotics.com/sharp-ir-distance-sensor-gp2d12.aspx
+Grove - Electricity Sensor
+Item #SS-SEN23931P
+$7.95
+The Electricity sensor module is a member of Grove. It is based on the TA12-200 current transformer which can change large alternating current into a small amplitude. You can use it to test large alternating current upto 5A.
+http://www.trossenrobotics.com/p/grove-electricity-sensor.aspx
+Grove - Rotary Angle Sensor
+Item #SS-COM22735P
+$4.95
+The potentiometer Grove produces analog output between 0 and Vcc (5V DC with Seeeduino) on its D1 connector. The D2 connector is not used. The angular range is 300 degrees with a linear change in value. The resistance value is 10k ohms, perfect for Arduino use. This may also be known as a rotary angle sensor.
+http://www.trossenrobotics.com/p/grove-rotary-angle-sensor.aspx
+Grove - Touch Sensor
+Item #SS-SEN11303P
+$4.95
+This is a simple touch sensor module. You can use it to replace a traditional push button. Using the TTP223-B touch detector IC It measures the capacitance of a metallic pad. It can detect the change in capacitance when a finger is near it. This is the same technology used in the iPhone touch screen. So you can place the metallic pad under a non-metallic surface such as a plastic or glass sheet and it will still work as a button.
+http://www.trossenrobotics.com/p/grove-touch-sensor.aspx
+Grove - Sound Sensor
+Item #SS-SEN12945P
+$6.95
+The Sound sensor module is a simple microphone. Based on the power amplifier LM386 and the electric microphone, it can be used to detect the sound strength of the environment. The value of output can be adjusted by the potentiometer.
+http://www.trossenrobotics.com/p/grove-sound-sensor.aspx
+Grove - Water Sensor
+Item #SS-SEN11304P
+$4.95
+This water sensor module is part of the Grove system. This sensor works by having a series of exposed traces connected to ground and interlaced between the grounded traces are the sens traces. The sensor traces have a weak pull-up resistor of 1 MΩ. The resistor will pull the sensor trace value high until a drop of water shorts the sensor trace to the grounded trace.
+http://www.trossenrobotics.com/p/grove-water-sensor.aspx
+Grove Alcohol Sensor
+Item #SS-SEN21723P
+$9.95
+Have you lost your beer? Do you need help finding it? You need an alcohol sensor. 
+http://www.trossenrobotics.com/p/grove-alcohol-sensor.aspx
+
+
+--------------------------------------------------------------------------------------------------------------------------
+#Test sprint 2:
+
+Test 1: 
+In dit experiment hebben wij door middel van senoren gekeken hoe je voor minder voedsel verspilling kan zorgen. In dit experiment hebben wij gebruik gemaakt van een methafor. In ons experiment is de boterham in de koelkast een stuk kipfilet. De Q Edsion scant de houdbaarheids datum. En weet welke producten je in huis hebt. In dit experiment heb je groene pesto en tomatensaus in huis. Na het scannen doet kiest de Q Edison voor het product dat bijna over datum is. In dit geval is dat de tomatensaus. Hierdoor geeft hij aan dat je dit met je kipfilet moet eten anders was je vergeten dat je dit in huis had en was het over datum gegaan.
+Experiment test 1 link: [https://youtu.be/rDtjc6Bi9bA](https://youtu.be/rDtjc6Bi9bA)
+
+Test 2: 
+In het tweede experiment hebben wij door middel van sensoren en LED lampjes gekeken hoe er minder voedsel kan worden weggooid. Vaak als je voor 1 persoon kookt is er veel te veel eten over. Dit wordt de volgende dag gegeten, beland in de vriezer of in de prullebak. Hier hebben wij het volgende voor bedacht. In dit experiment wordt weer gebruik gemaakt van een methafor. De Arduino met het rode lampje is een huis waar je geen eten kunt afhalen (tegen een vergoeding) en de Arduino kit met het groene lampje is een huis waar je aan kunt schuiven of eten kut afhalen. In dit experiment hebben wij bedacht dat je gezamelijk voor minder voedsel verspilling kan zorgen. Vaak is bij sommige huizen toch al gekookt. Waarom zou iemand dan niet tegen een vergoeding een portie kunnen ophalen. 
+Experiment test 2 link: [https://youtu.be/RwTUuUmcVnc](https://youtu.be/RwTUuUmcVnc)
+
+--------------------------------------------------------------------------------------------------------------------------
+
