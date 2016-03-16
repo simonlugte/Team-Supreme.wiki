@@ -526,3 +526,22 @@ Experiment test 2 link: [https://youtu.be/RwTUuUmcVnc](https://youtu.be/RwTUuUmc
 
 --------------------------------------------------------------------------------------------------------------------------
 
+#Analyse spint 2:
+
+Perceptie: waarnemingsvermogen
+Cognitie: denkvermogen
+Human centered design: is een raamwerk van processen. Waarin de behoeften, wensen en beperkingen van de mens als eindgebruiker van een product, dienst of proces wordt uitgebreid. En aandacht wordt gegeven in elke stappen van het ontwerpproces.
+Semiotiek: Het weergeven van tekens. Hoe mensen de werkelijkheid afbeelden, vast leggen en weergeven in symbolen of tekenis die staan staan voor een afgesproken betekenins. 
+
+De betekenissen van symbolen en tekenens is aangeleerd door mensen om het te kunnen begrijpen. Cognitief denken met betrekking tot human centerd design zet aan tot nadenken en reflectie over de sematiek. 
+
+Afordance principe: De perceptie van de functie van een object. Zoals een knop die ingedrukt kan worden of een schakel die kan worden overgehaald. Door de samenkomst hebben bepaalde objecten een functie gekregen in de perceptie van mensen. De term Afordance komt uit de psychologie. Tegenwoordig een veel voorkomende term in Interaction Design. In Human Centerd Design komt dit terug door het gebruik van semiotiek en visuele ondersteuningen. 
+
+--------------------------------------------------------------------------------------------------------------------------
+
+#Ontwerpsprint 2
+
+
+
+
+
