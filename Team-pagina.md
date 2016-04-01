@@ -21,13 +21,8 @@ Buisman github opdrachten: https://github.com/buimf/ubipsych/issues/
 Arduino link: http://www.gearbest.com/development-boards/pp_211519.html 
 
 --------------------------------------------------------------------------------------------------------------------------
-# Ontwerp uitdaging:
-
-Tijdens dit vak willen wij als team vooral richten op voedselverspilling. De situatie die wij nader willen onderzoeken is als volgt. Van voedselverspilling naar geen voedselverspilling. Onze doelgroep zijn studenten. De huidige situatie voor studenten is als volgt. Studenten hebben het vaak druk met school en werk waardoor ze wel eens vergeten wat ze in de voorraadkast of koelkast hebben liggen. Hierdoor wordt er vaak eten weggegooid. Dit is zonde en kost geld. Studenten hebben over het algemeen niet veel geld. Hoe kunnen wij door middel van technologie ervoor zorgen dat studenten minder voedsel verspillen. De gewenste situatie is dat studenten minder tot geen voedsel meer weggooien. Doordat zij zich er bewust van zijn wat er in huis is. 
-
 
 # Prototype sprint 1:
-
 De prototypefase was de eerste sprint die wij als team gestart zijn. Aller eerst hebben wij een Github account aangemaakt met daarbij een teampagina en individuele pagina's. Op deze pagina gaan alle ondervonden inzichten in kaart brengen en op onze persoonlijke pagina's gaan wij reflecteren. In deze eerste sprint hebben wij de Edison Robot ontdekt. Als team hebben wij onderzoek gedaan naar de mogelijkheden van prototyping in combinatie met de Edison. Wij hebben de volgende elementen van de Edison onderzocht:
 
 ## Wat zijn de Inputs:
@@ -435,6 +430,57 @@ Afordance principe: De perceptie van de functie van een object. Zoals een knop d
 --------------------------------------------------------------------------------------------------------------------------
 
 #Ontwerpsprint 2
+
+Tijdens dit vak willen wij als team vooral richten op voedselverspilling. De situatie die wij nader willen onderzoeken is als volgt. Van voedselverspilling naar geen voedselverspilling. Onze doelgroep zijn studenten. De huidige situatie voor studenten is als volgt. Studenten hebben het vaak druk met school en werk waardoor ze wel eens vergeten wat ze in de voorraadkast of koelkast hebben liggen. Hierdoor wordt er vaak eten weggegooid. Dit is zonde en kost geld. Studenten hebben over het algemeen niet veel geld. Hoe kunnen wij door middel van technologie ervoor zorgen dat studenten minder voedsel verspillen. De gewenste situatie is dat studenten minder tot geen voedsel meer weggooien. Doordat zij zich er bewust van zijn wat er in huis is. 
+
+
+--------------------------------------------------------------------------------------------------------------------------
+
+# Prototype sprint 3
+
+
+
+
+
+
+# Test sprint 3:
+
+
+
+
+# Analyse sprint 3:
+
+
+
+
+# Ontwerp sprint 3:
+
+
+
+--------------------------------------------------------------------------------------------------------------------------
+
+# Ontwerp spritn 4:
+Ladder of Echantment
+
+1. argumentation
+Onze koelkast en voorraadkast kan meten wanneer welke producten over datum gaan. Op die manier kan er naar de student worden gecommuniceerd of er producten bijna over datum gaan of niet. De houdbaarheidsdatum wordt gescand door middel van een sensor.
+
+2. Personalization
+
+Iedereen heeft andere producten in zijn voorraadkast of koelkast liggen. Daarnaast is kenmerkend voor studenten dat zij erg flexibel zijn en bijvoorbeeld ook dagen niet thuis eten. Als de producten die in de koelkast worden gelegd worden opgeslagen kan deze data verzameld worden. Hierdoor kunnen de boodschappen van de student inzichtelijk worden gemaakt. Met deze data kan een persoonlijk profiel worden gemaakt van de booschappen van de student.
+
+3. Socialization
+
+Door middel van de verkregen data en het persoonlijke profiel van de studenten kan er een sociaal netwerk worden opgezet. Studenten kunnen bij houden wat ze financieel kwijt zijn aan boodschappen. Daarnaast kunnen ze tips en trucs met elkaar delen over gerechten. Het netwerk zou ook van alle producten die bijna over datum gaan een recept kunnen maken. Deze recepten kunnen studenten weer met elkaar delen.
+
+4. Gamification
+
+Des te minder voedsel studenten weg gooien des te meer punten zij in het sociaal netwerk kunnen verdienen. Met deze punten kunnen zij bijvoorbeeld weer recepten kopen of korting krijgen bij bepaalde winkels die ook tegen voedsel verspilling zijn. 
+
+5. Storification
+
+Elk profiel binnen het sociale netwerk vertelt zijn eigen verhaal. Je ziet wat studenten kopen aan boodschappen maar ook wat ze maken. Hierdoor staan de profielen gelijk een een lifestyle. Eten de studenten gezond? Ongezond? Of letten ze vooral op de centen? Met al deze verzamelde data ontstaan er karakters.
+
 
 
 
