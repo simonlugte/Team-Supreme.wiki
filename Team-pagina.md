@@ -311,140 +311,30 @@ void loop() {
 
 2) Door de delay op te voeren kan je de LED lampjes sneller laten knipperen.
 3) Morse code:
-//Define the LED Pin
-define PIN_OUT        9
-//Define unit length in ms
-define UNIT_LENGTH    250
-//Build a struct with the morse code mapping
-static const struct {const char letter, *code;} MorseMap[] =
-{
-	{ 'A', ".-" },
-	{ 'B', "-..." },
-	{ 'C', "-.-." },
-	{ 'D', "-.." },
-	{ 'E', "." },
-	{ 'F', "..-." },
-	{ 'G', "--." },
-	{ 'H', "...." },
-	{ 'I', ".." },
-	{ 'J', ".---" },
-	{ 'K', ".-.-" },
-	{ 'L', ".-.." },
-	{ 'M', "--" },
-	{ 'N', "-." },
-	{ 'O', "---" },
-	{ 'P', ".--." },
-	{ 'Q', "--.-" },
-	{ 'R', ".-." },
-	{ 'S', "..." },
-	{ 'T', "-" },
-	{ 'U', "..-" },
-	{ 'V', "...-" },
-	{ 'W', ".--" },
-	{ 'X', "-..-" },
-	{ 'Y', "-.--" },
-	{ 'Z', "--.." },
-	{ ' ', "     " }, //Gap between word, seven units 
-		
-	{ '1', ".----" },
-	{ '2', "..---" },
-	{ '3', "...--" },
-	{ '4', "....-" },
-	{ '5', "....." },
-	{ '6', "-...." },
-	{ '7', "--..." },
-	{ '8', "---.." },
-	{ '9', "----." },
-	{ '0', "-----" },
-		
-	{ '.', "·–·–·–" },
-	{ ',', "--..--" },
-	{ '?', "..--.." },
-	{ '!', "-.-.--" },
-	{ ':', "---..." },
-	{ ';', "-.-.-." },
-	{ '(', "-.--." },
-	{ ')', "-.--.-" },
-	{ '"', ".-..-." },
-	{ '@', ".--.-." },
-	{ '&', ".-..." },
-};
-void setup()
-{
-  pinMode( PIN_OUT, OUTPUT );
-  digitalWrite( PIN_OUT, LOW );
+// the setup function
+void setup() {
+  // initialize digital pin 13 as an output.
+  pinMode(13, OUTPUT);
 }
-void loop()
-{
-  String morseWord = encode( "SOS " );
-    
-  for(int i=0; i<=morseWord.length(); i++)
-  {
-    switch( morseWord[i] )
-    {
-      case '.': //dit
-        digitalWrite( PIN_OUT, HIGH );
-        delay( UNIT_LENGTH );
-        digitalWrite( PIN_OUT, LOW );
-        delay( UNIT_LENGTH );
-          
-        break;
-      case '-': //dah
-        digitalWrite( PIN_OUT, HIGH );
-        delay( UNIT_LENGTH*3 );
-        digitalWrite( PIN_OUT, LOW );
-        delay( UNIT_LENGTH );
-          
-        break;
-      case ' ': //gap
-        delay( UNIT_LENGTH );
-    }
-  }
+
+// the loop function 
+void loop() {
+  blink(100); // short blink
+  blink(100); // short blink
+  blink(100); // short blink
+  blink(1000); // long blink
+  blink(1000); // long blink
+  blink(1000); // long blink
+  blink(100); // short blink
+  blink(100); // short blink
+  blink(100); // short blink
 }
-String encode(const char *string)
-{
-  size_t i, j;
-  String morseWord = "";
-  
-  for( i = 0; string[i]; ++i )
-  {
-    for( j = 0; j < sizeof MorseMap / sizeof *MorseMap; ++j )
-    {
-      if( toupper(string[i]) == MorseMap[j].letter )
-      {
-        morseWord += MorseMap[j].code;
-        break;
-      }
-    }
-    morseWord += " "; //Add tailing space to seperate the chars
-  }
-  return morseWord;  
-}
-String decode(String morse)
-{
-  String msg = "";
-  
-  int lastPos = 0;
-  int pos = morse.indexOf(' ');
-  while( lastPos <= morse.lastIndexOf(' ') )
-  {    
-    for( int i = 0; i < sizeof MorseMap / sizeof *MorseMap; ++i )
-    {
-      if( morse.substring(lastPos, pos) == MorseMap[i].code )
-      {
-        msg += MorseMap[i].letter;
-      }
-    }
-    lastPos = pos+1;
-    pos = morse.indexOf(' ', lastPos);
-    
-    // Handle white-spaces between words (7 spaces)
-    while( morse[lastPos] == ' ' && morse[pos+1] == ' ' )
-    {
-      pos ++;
-    }
-  }
-  return msg;
+
+int blink(int duration){    // set duration in miliseconds for long or short blink
+  digitalWrite(13, HIGH);   // turn the LED on (HIGH is the voltage level)
+  delay(duration);          // wait for a second
+  digitalWrite(13, LOW);    // turn the LED off by making the voltage LOW
+  delay(100);               // wait for a second
 }
 4) Infrarood sensor waarmee de Q Edsion kan worden aangestuurd. 
 5) E Qdison kan gebruikt worden als je bepaalde sensoren wilt meten. Zoals infrarood, geluid, communicatie, LED en detectie sensor. Deze sensoren zijn gemakkelijk te leren en het gebruik is toegankelijk voor jong en oud. Als je een situatie bepaald waar je meerdere sensoren wilt gebruiken is het beter om de arduino te gebruiken. Ardruino beschikt over veel meer verschillende sensoren die los gekocht kunnen worden en zelf kunnen worden toegepast. Als je bijvoorbeeld wat met geluid en muziek wilt doen is het beter om een Arduino toepassing te gebruiken. 
