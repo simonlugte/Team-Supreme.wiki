@@ -331,9 +331,9 @@ void loop() {
 }
 
 int blink(int duration){    // set duration in miliseconds for long or short blink
-  digitalWrite(13, HIGH);   // turn the LED on (HIGH is the voltage level)
+  digitalWrite(13, HIGH);   // turn the LED on 
   delay(duration);          // wait for a second
-  digitalWrite(13, LOW);    // turn the LED off by making the voltage LOW
+  digitalWrite(13, LOW);    // turn the LED off by 
   delay(100);               // wait for a second
 }
 4) Infrarood sensor waarmee de Q Edsion kan worden aangestuurd. 
