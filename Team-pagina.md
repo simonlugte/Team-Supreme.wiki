@@ -21,6 +21,11 @@ Buisman github opdrachten: https://github.com/buimf/ubipsych/issues/
 Arduino link: http://www.gearbest.com/development-boards/pp_211519.html 
 
 --------------------------------------------------------------------------------------------------------------------------
+# Ontwerp uitdaging:
+
+Tijdens dit vak willen wij als team vooral richten op voedselverspilling. De situatie die wij nader willen onderzoeken is als volgt. Van voedselverspilling naar geen voedselverspilling. Onze doelgroep zijn studenten. De huidige situatie voor studenten is als volgt. Studenten hebben het vaak druk met school en werk waardoor ze wel eens vergeten wat ze in de voorraadkast of koelkast hebben liggen. Hierdoor wordt er vaak eten weggegooid. Dit is zonde en kost geld. Studenten hebben over het algemeen niet veel geld. Hoe kunnen wij door middel van technologie ervoor zorgen dat studenten minder voedsel verspillen. De gewenste situatie is dat studenten minder tot geen voedsel meer weggooien. Doordat zij zich er bewust van zijn wat er in huis is. 
+
+
 # Prototype sprint 1:
 
 De prototypefase was de eerste sprint die wij als team gestart zijn. Aller eerst hebben wij een Github account aangemaakt met daarbij een teampagina en individuele pagina's. Op deze pagina gaan alle ondervonden inzichten in kaart brengen en op onze persoonlijke pagina's gaan wij reflecteren. In deze eerste sprint hebben wij de Edison Robot ontdekt. Als team hebben wij onderzoek gedaan naar de mogelijkheden van prototyping in combinatie met de Edison. Wij hebben de volgende elementen van de Edison onderzocht:
