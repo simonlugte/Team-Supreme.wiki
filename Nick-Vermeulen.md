@@ -259,7 +259,6 @@ Omdat je geen LCD scherm mag gebruiken, kan je LED lamp in plaats van de buzzer 
 **Reflectie**
 Het was tijdens deze sprint de bedoeling dat we individueel aan de slag gingen met één unieke sensor te laten werken. Door met deze sensor te werken leer je hoe je deze kan toepassen en kan je hem later misschien toepassen op je prototype. Voor deze sprint kregen wij 4 uur de tijd om minimaal deze opdracht te voltooien voor een voldoende. Deze opdracht was bedoelt om individueel te doen maar omdat die van mij en Roland samen gebruikt moesten worden hebben we besloten deze te gaan koppelen. We hebben er lang over gedaan om het werkend het lag aan de code die we hadden toegepast. Door hulp van medestudenten is het ons uiteindelijk gelukt.
 
-————————————————————————————————————————————————————————
 
 **Sprint 10 testen
 Experiment**
@@ -269,7 +268,6 @@ Voor dit experiment hebben wij (bij Argyle thuis) 3 verschillende gekleurde post
 
 Zie blog: _http://supreme-ubicom.weebly.com/week-3_
 
-————————————————————————————————————————————————————————
 
 **Sprint 11 analyse 
 Communicatie en gedrag**
@@ -390,7 +388,7 @@ Zie blog:_ http://supreme-ubicom.weebly.com/week-5_
 **Reflectie**
 Net als sprint 3 test luidt hetzelfde verhaal, alleen hebben wij geprobeerd het verhaal uit te beelden met behulp van de Arduino kit. Hierbij heeft Simon het gefilmd, maar zijn telefoon ging stuk waardoor wij geen filmpje hiervan hebben.
 
-Zie blog: http://supreme-ubicom.weebly.com/week-5
+Zie blog: _http://supreme-ubicom.weebly.com/week-5_
 
 
 # Sprint 15 analyse
