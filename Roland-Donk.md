@@ -58,6 +58,7 @@ Wat heb je nodig om de sensor te laten werken?
 De arduino kit inclusief kabels en een verlengblok om beide sensoren in te kunnen pluggen.
 
 Hoe weet je dat je sensor werkt?
+
 Zodra de timer afgaat, dan gaat de buzzer af waardoor je weet dat beide sensoren werken.
 
 Beschrijf de technische eigenschappen van deze sensor.
