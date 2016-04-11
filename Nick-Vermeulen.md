@@ -394,10 +394,11 @@ Zie blog: _http://supreme-ubicom.weebly.com/week-5_
 # Sprint 15 analyse
 # Lab in the wild test
 
-Dit is het resultaat van de “test jou social intelligentie”:
 
+
+_Dit is het resultaat van de “test jou social intelligentie”:_
 ￼￼
-￼
+￼![](http://supreme-ubicom.weebly.com/uploads/5/0/3/0/50302513/4175911_orig.jpg)
 Bron: _http://www.labinthewild.org/_
 
 
