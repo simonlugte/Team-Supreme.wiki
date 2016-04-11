@@ -53,13 +53,17 @@ Elke student gaat aan de slag om één (unieke) sensor te laten werken. Dit gaat
 Het was aan de team de opdracht dat elk teamlid één (unieke) sensor werkend kreeg. Hiervoor hebben Nick en ik samen gewerkt om een buzzer in combinatie met een timer te laten werken voor ons fictief verhaal waarbij consumerings middelen over datum gaan in een koelkast. Hierbij hebben wij de volgende vragen beantwoord:
 
 Buzzer gecombineerd met timer (Roland/Nick)
-•	wat heb je nodig om de sensor te laten werken?
+
+Wat heb je nodig om de sensor te laten werken?
 De arduino kit inclusief kabels en een verlengblok om beide sensoren in te kunnen pluggen.
-•	hoe weet je dat je sensor werkt?
+
+Hoe weet je dat je sensor werkt?
 Zodra de timer afgaat, dan gaat de buzzer af waardoor je weet dat beide sensoren werken.
-•	beschrijf de technische eigenschappen van deze sensor.
+
+Beschrijf de technische eigenschappen van deze sensor.
 Eigenschappen van een timer zijn werkspanning 2V-15V, DIP 8 aansluiting en een max frequentie van 2.1MHZ. 
-•	wat is een alternatief, als je het niet aan de praat krijgt?
+
+Wat is een alternatief, als je het niet aan de praat krijgt?
 Aangezien je geen lcd scherm mag gebruiken, kan je voor de buzzer een led lamp gebruiken maar voor de timer niks.
 
 
