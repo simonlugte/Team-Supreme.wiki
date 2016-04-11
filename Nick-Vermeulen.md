@@ -35,7 +35,6 @@ Door alle variabele in kaart te brengen kun je het experiment afbakenen waardoor
 **Reflectie**
 Vandaag hebben we geleerd hoe je een gecontroleerd experiment moet doen. We hebben tijdens deze sprint een experiment gedaan met de Q-Edison. We hebben uitgezocht hoe het komt dat de ene Q-Edison sneller is dan de andere. Als eerst hebben we ze beide een naam gegeven. Ze begonnen bij een startlijn. Beide hadden we zo ingesteld dat ze reageren op geluid bijvoorbeeld op tafel tikken. De eerste paar pogingen ging missen omdat ze naar de verkeerde kant op reden, na vele pogingen is toch gelukt. De factoren die van invloed waren (independent variabel) op de test was de vuil die onder wielen zat dit zorgde er voor een afwijking van de route. De dependentie variabel bij ons experiment zijn de afstand en de tijd. De control variabel was de afstand van het start naar het eind punt waar ze naar toe moesten rijden. We wilde nog meer testen uit gaan voeren maar omdat we zoveel tijd kwijt waren met deze test hebben we bij deze gehouden. Voor mijn gevoel heb ik door dit experiment door hoe ik een gecontroleerd test moet uitvoeren.
 
-————————————————————————————————————————————————————————
 
 **Sprint 3 analyseren**
 **Analoog tussen de mens en Edison Robot**
