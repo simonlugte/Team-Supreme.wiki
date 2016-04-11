@@ -230,8 +230,9 @@ Deze les kregen we de theorie over cognitie en de semiotiek. Daar naast was het 
 **Sprint 8 ontwerp fase
 Diagram ontwerpen voor concept**
 
-￼
-Mijn diagram
+￼￼![](http://supreme-ubicom.weebly.com/uploads/5/0/3/0/50302513/4175911_orig.jpg)
+Bron: _http://www.labinthewild.org/_
+_Mijn diagram_
 
 **Reflectie**
 Er werd verwacht dat we tijdens deze sprint het concept verder zouden gaan uitwerken. Om eerst onderzoek te gaan doen naar problemen die we tegenkomen in het concept door middel van een diagram. Door deze problemen vast te leggen kunnen we onderzoek doen om hoe we deze kunnen verbeteren. Voor deze sprint kregen wij 4 uur de tijd om deze opdracht te voltooien voor een voldoende. Deze opdracht zijn we eerst gaan bepalen met het team welke startpunt elk persoon ging onderzoeken. Daarna zijn wij individueel van elkaar een diagram gaan uitwerken. Aan het einde zijn we met elkaar elke diagram gaan bekijken en hebben we besproken welke problemen we tegen kwamen.
@@ -398,8 +399,7 @@ Zie blog: _http://supreme-ubicom.weebly.com/week-5_
 
 _Dit is het resultaat van de “test jou social intelligentie”:_
 ￼￼
-￼![](http://supreme-ubicom.weebly.com/uploads/5/0/3/0/50302513/4175911_orig.jpg)
-Bron: _http://www.labinthewild.org/_
+![](file:///Users/nickvermeulen/Desktop/Schermafbeelding%202016-04-08%20om%2013.14.42.png)
 
 
 **Sprint 16 ontwerpen**
