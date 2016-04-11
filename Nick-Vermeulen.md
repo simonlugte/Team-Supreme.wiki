@@ -399,7 +399,6 @@ Zie blog: _http://supreme-ubicom.weebly.com/week-5_
 
 _Dit is het resultaat van de “test jou social intelligentie”:_
 ￼￼
-![](file:///Users/nickvermeulen/Desktop/Schermafbeelding%202016-04-08%20om%2013.14.42.png)
 
 
 **Sprint 16 ontwerpen**
