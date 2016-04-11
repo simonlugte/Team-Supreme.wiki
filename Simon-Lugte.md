@@ -363,6 +363,8 @@ Resultaat van de "test jou social intelligentie"
 De voorbereidingen voor de expositie zijn begonnen!
 
 # Week 8 
+
+Foto's expo op de blog: [http://supreme-ubicom.weebly.com/expo](http://supreme-ubicom.weebly.com/expo)
 Reflectie: Tijdens de expositie zagen wij de kans om ons concept uitvoering te testen. Wij hebben zowel van medestudenten als leraren veel feedback ontvangen over ons concept en over onze tentoonstelling. Bij de expositie hebben wij over ons toekomstbeeld verteld. Namelijk een achterliggend platform die van al je producten die bijna over datum zijn recepten aanbied. Dus nu naast de bewustwording worden er ook suggesties gedaan. Naast licht sensoren kunnen er ook scanners in de plankjes van de koelkast komen die de barcodes scannen. Deze met houdbaarheidsdatum en al verwerken in je telefoon om jou altijd te kunnen herinneren. Naast de koelkast kan ook een platform komen waar mensen recepten kunnen delen. Deze Arduino mogelijkheid zagen wij niet voor de hand liggen waardoor wij hebben gekozen om een methafor te gebruiken en met licht te werken. Mio heeft ons uitvoerig feedback gegeven. Het puntje wat mij bij blijft dat wij meer moesten experimenteren met de arduino en de sensoren op de doelgroep. In onze tentoonstelling hadden wij voor lichtsensoren gekozen. Voor de volgende keer zullen we als team meerde sensoren tegelijker tijd laten zien en de reactie van bezoekers analyseren om te kijken wat werkt en niet. 
 
 
