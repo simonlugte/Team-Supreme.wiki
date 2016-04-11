@@ -1,12 +1,12 @@
 # Week 1
 
-**Sprint 1 prototype**
-**Werken testen met Q Edison ** 
+**Sprint 1 prototype
+Werken testen met Q Edison** 
 
 Opdracht 1: welke zintuigen en actuatoren (inputs, outputs, efferent, afferente stromen) kan ik bij mijn doelgroep aanspreken met een Q Edison?
 Ruiken, communiceren, zien, voelen, geluid maken en lezen.
 
-**Opdracht 2: wat kan hij zoal? Welke zintuigen heeft een Q Edison (afferent, inputs) **
+**Opdracht 2: wat kan hij zoal? Welke zintuigen heeft een Q Edison (afferent, inputs)**
 - Obstacle detection: Infrared using 2 IR LEDs (front left and right) and IR receiver module (doubles as IR receiver)
 - Remote control: IR receiver module (38kHz) Edison can learn IR codes from most standard TV/DVD remote controls
 - Infrared data comms: IR receiver module (double as obstacle detection sensor and IR remote receiver)
@@ -18,7 +18,6 @@ Bron: _https://meetedison.com/technical/_
 **Reflectie**
 We hebben als team een Github account aangemaakt, daarnaast een teamwiki waarop wij konden bijhouden wat elke sprint is gedaan. Één persoon werd als beheerder van de teampagina aangewezen dit was bij ons Simon. Daarna kregen wij twee Q Edison Robots om mee te testen en onderzoek uit te gaan voeren. Het doel van deze les was de mogelijkheden onderzoeken van de Edison robot, welk materiaal de robot bevat (sensoren etc.) en welke gedragingen. Voor deze sprint kregen wij 4 uur de tijd om minimaal deze opdracht te voltooien voor een voldoende. Deze opdracht deden wij als groep waarbij de vragen die werden gesteld, als taken werden verdeeld onder de groep. Alles voldeed naar verwachtingen want de vragen waren zo gesteld dat je niets fout kon doen. Het is handig om te weten wat de mogelijkheden en gedragingen zijn zodat die kunnen toepassen bij het testen.
 
-————————————————————————————————————————————————————————
 
 **Sprint 2 testen**
 **Test uitvoeren met Q Edison**
@@ -41,13 +40,13 @@ Vandaag hebben we geleerd hoe je een gecontroleerd experiment moet doen. We hebb
 **Sprint 3 analyseren**
 **Analoog tussen de mens en Edison Robot**
 
-Beschrijf aspecten waarin menselijke maat niet van toepassing is op drones (zoals de Q Edison) elke student ten minste vijf.
+**Beschrijf aspecten waarin menselijke maat niet van toepassing is op drones (zoals de Q Edison) elke student ten minste vijf.**
 - Besluit nemen (perceptie) 
 - Niet leren 
 - Geen gedrag 
 - Niet bewust van zichzelf ( geen perceptie)
 - Heeft geen motoriek (geen perceptie)
-Beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones -elke student ten minste vijf.
+**Beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones -elke student ten minste vijf.**
 - Waarnemen filmen
 - Waarnemen d.m.v. afstand bepalen 
 - Licht gevoelig
@@ -220,74 +219,72 @@ Conceptuele model is hoe je denkt dat het product gebruikt zal worden.
 Het mentale model hoe het product wordt gebruikt. 
 **Perceptie legt een FILTER over onze waarneming (niet alles wat waar te nemen valt kunnen we ook daadwerkelijk** **voelen/horen/zien). Geldt een dergelijk probleem ook voor onze cognitieve functies?**
 Dit geldt ook voor cognitieve functies deze hebben ook beperkingen. Het verschilt per persoon daarom is het belangrijk om onderzoek te doen naar je gekozen doelgroep.
-Ken je multimedia uitingen die zijn gebaseerd op inzichten die direct voortvloeien uit kennis van COGNITIEVE functies van de MENS?
+**Ken je multimedia uitingen die zijn gebaseerd op inzichten die direct voortvloeien uit kennis van COGNITIEVE functies van de MENS?**
 Er zijn hier veel verschillende uitingen van bijvoorbeeld heel veel spellen voor kinderen die gericht zijn op het leren.
-Wat is volgens jouw de betekenis van het fenomeen laterisatie van het brein voor ontwerpers?
+**Wat is volgens jouw de betekenis van het fenomeen laterisatie van het brein voor ontwerpers?**
 Laterisatie is de neurologische ontwikkeling van de hersenen. Hierin wordt bepaald welke specialisaties de linker- en rechterhersenhelft krijgen. Het heeft ook te maken met specialisatie in taal dat je bepaalde vak termen kent, zoals bijvoorbeeld codeer taal.
 
-Reflectie 
+**Reflectie** 
 Deze les kregen we de theorie over cognitie en de semiotiek. Daar naast was het de bedoeling om nog een aantal opdracht te maken over de kennis die we hadden opgedaan van de theorie. Maar tijdens deze sprint kregen wij maar 1 uur de tijd daar in kregen we alleen de theorie, daar door hadden we geen tijd meer gehad om de opdrachten te maken, deze hebben we geprobeerd na de les nog te maken.
 
-————————————————————————————————————————————————————————
 
-Sprint 8 ontwerp fase
-Diagram ontwerpen voor concept
+**Sprint 8 ontwerp fase
+Diagram ontwerpen voor concept**
 
 ￼
 Mijn diagram
 
-Reflectie
+**Reflectie**
 Er werd verwacht dat we tijdens deze sprint het concept verder zouden gaan uitwerken. Om eerst onderzoek te gaan doen naar problemen die we tegenkomen in het concept door middel van een diagram. Door deze problemen vast te leggen kunnen we onderzoek doen om hoe we deze kunnen verbeteren. Voor deze sprint kregen wij 4 uur de tijd om deze opdracht te voltooien voor een voldoende. Deze opdracht zijn we eerst gaan bepalen met het team welke startpunt elk persoon ging onderzoeken. Daarna zijn wij individueel van elkaar een diagram gaan uitwerken. Aan het einde zijn we met elkaar elke diagram gaan bekijken en hebben we besproken welke problemen we tegen kwamen.
 
 Deze punten moeten we later in het proces gaan onderzoeken en zo nodig gaan verbeteren. We hebben allemaal het zelfde proces door lopen. Hierdoor kom je er achter welke aannames je doet tijdens het proces die mensen door lopen. We waren er deze les met ze tweeën in de les we hebben besloten om beide een andere situatie te nemen maar wel met het zelfde begin punt te nemen. Ons concept is voedsel verspillen en het besef hebben van wat je in je voorraadkast en koelkast hebt. Ik kwam er achter dat tijdens de diagram maken dat we er rekening mee moet houden dat mensen niet kijken wat er in de koelkast ligt. Dat ze nieuw boodschappen gaan doen en daar door niet zien dat er producten over de datum zijn. We moeten de mensen eerder tonen dat er producten bijna of die dag over de datum zijn. We zijn geen problemen tegen gekomen tijdens deze opdracht. Door dat we hadden afgesproken welke uitgangspunten we per persoon zouden nemen was het duidelijk wat we moesten doen. We zijn geen problemen tegen gekomen tijdens het proces door dat we duidelijk afspraken van te voren hadden gemaakt. 
 
-————————————————————————————————————————————————————————
 
-Week 3
+# Week 3
 
-Sprint 9 prototype 
-(unieke) sensor 
+**Sprint 9 prototype 
+(unieke) sensor** 
 
-Opdracht:
+**Opdracht:**
 Elke student gaat aan de slag om één (unieke) sensor te laten werken. Dit gaat naast het werk om een testbaar prototype te maken, om je concept te verbeteren. Handig zou zijn om deze werkende sensor te gebruiken in je test.
 Het was aan de team de opdracht dat elk teamlid één (unieke) sensor werkend kreeg. Hiervoor hebben ik samen met Roland gewerkt dit om een buzzer in combinatie met een timer te laten werken voor ons fictief verhaal waarbij consumering middelen over datum gaan in een koelkast. Dit zijn de vragen die wij hebben beantwoord:  
-Wat heb je nodig om de sensor te laten werken? 
+**Wat heb je nodig om de sensor te laten werken?** 
 De Arduino kit, kabels en een verleng blok om beide sensoren te kunnen koppelen. Ik heb de timer getest dit heb ik samen met Roland gedaan want die ging met de buzzer deze moesten we combineren
-Hoe weet je dat je sensor werkt? 
+**Hoe weet je dat je sensor werkt?** 
 Zodra de timer afgaat, dan gaat de buzzer af waardoor je weet dat beide sensoren werken.
-Beschrijf de technische eigenschappen van deze sensor. 
+**Beschrijf de technische eigenschappen van deze sensor.** 
 De eigenschappen van een timer zijn: werkspanning 2V-15V, DIP 8 aansluiting en een maximale frequentie van 2.1MHZ.
-Wat is een alternatief, als je het niet aan de praat krijgt? 
+**Wat is een alternatief, als je het niet aan de praat krijgt?** 
 Omdat je geen LCD scherm mag gebruiken, kan je LED lamp in plaats van de buzzer gebruiken maar voor de timer is er geen andere optie. 
 
-Reflectie
+**Reflectie**
 Het was tijdens deze sprint de bedoeling dat we individueel aan de slag gingen met één unieke sensor te laten werken. Door met deze sensor te werken leer je hoe je deze kan toepassen en kan je hem later misschien toepassen op je prototype. Voor deze sprint kregen wij 4 uur de tijd om minimaal deze opdracht te voltooien voor een voldoende. Deze opdracht was bedoelt om individueel te doen maar omdat die van mij en Roland samen gebruikt moesten worden hebben we besloten deze te gaan koppelen. We hebben er lang over gedaan om het werkend het lag aan de code die we hadden toegepast. Door hulp van medestudenten is het ons uiteindelijk gelukt.
 
 ————————————————————————————————————————————————————————
 
-Sprint 10 testen
-Experiment
+**Sprint 10 testen
+Experiment**
 
-Beschrijf in je persoonlijk labjournaal hoe het experiment verlopen is.
+**Beschrijf in je persoonlijk labjournaal hoe het experiment verlopen is**.
 Voor dit experiment hebben wij (bij Argyle thuis) 3 verschillende gekleurde post-it’s gebruikt en geplakt op de koelkast om uit te beelden wanneer een product in de koelkast over datum ging. Uit het filmpje is te zien dat er anders gereageerd wordt zodra er een andere kleur post-it op de zijkant van de koelkast is geplakt. Men kijkt dan meteen welk product over datum is en of hij hier nog gebruik van kan maken voor een gerecht.
 
-Zie blog: http://supreme-ubicom.weebly.com/week-3
+Zie blog: _http://supreme-ubicom.weebly.com/week-3_
 
 ————————————————————————————————————————————————————————
 
-Sprint 11 analyse 
-Communicatie en gedrag
+**Sprint 11 analyse 
+Communicatie en gedrag**
 
-Opdracht:
-1. Waarom is het van belang om kennis te hebben over de functies van “menselijke” communicatie? Welke vakgebieden houden zich bezig met communicatie? Informatie is een basis van communicatie. Door de emoties te herkenen kan je daar op inspelen. Communicatie word op elk vakgebied toegepast met mensen en ook machines.   
-2. Wat wordt verstaan onder het zender-ontvanger model & het signaal-ruis verhouding? Het zender-ontvanger model duidt de communicatie aan tussen de twee partijen er gaat dus zowel informatie van A naar B en van B naar. Reciproktijk als signaal sterker word word de ruis zwakker ook andersom. Zender codeert een boodschap en de ontvanger cedoeerd deze boodschap. Door de ruis komt de informatie minder over bij de ontvanger. 
-3. Waarom is het concept RUIS van groot praktisch nut voor CMDers? Kun je voorbeelden noemen? Door de ruis ontstaan problemen hier kunnen wij als cmders praktische oplossingen voor kunnen verzinnen verzinnen. Voorbeelden: user experimens compleet te ontwerpen kan je de ruis zo beïnvloeden zodat het mee  
-4. Ben je instaat om de begrippen “Sensory Gap” en “Semantic Gap” te koppelen aan de “communicatieve aspecten” van moderne MULTIMEDIA.   Semantiek Gap moeilijk word niet begrijpen De koppeling is bij moderne multimedia is er een diseruptie tussen het verband dit komt door de komst  van computer en media die niet sensors 
+**Opdracht:
+1. Waarom is het van belang om kennis te hebben over de functies van “menselijke” communicatie? Welke vakgebieden houden zich bezig met communicatie?** Informatie is een basis van communicatie. Door de emoties te herkenen kan je daar op inspelen. Communicatie word op elk vakgebied toegepast met mensen en ook machines.   
+**2. Wat wordt verstaan onder het zender-ontvanger model & het signaal-ruis verhouding?** Het zender-ontvanger model duidt de communicatie aan tussen de twee partijen er gaat dus zowel informatie van A naar B en van B naar. Reciproktijk als signaal sterker word word de ruis zwakker ook andersom. Zender codeert een boodschap en de ontvanger cedoeerd deze boodschap. Door de ruis komt de informatie minder over bij de ontvanger. 
+**3. Waarom is het concept RUIS van groot praktisch nut voor CMDers? Kun je voorbeelden noemen?** Door de ruis ontstaan problemen hier kunnen wij als cmders praktische oplossingen voor kunnen verzinnen verzinnen. Voorbeelden: user experimens compleet te ontwerpen kan je de ruis zo beïnvloeden zodat het mee  
+**4. Ben je instaat om de begrippen “Sensory Gap” en “Semantic Gap” te koppelen aan de “communicatieve aspecten” van moderne MULTIMEDIA.** Semantiek Gap moeilijk word niet begrijpen De koppeling is bij moderne multimedia is er een diseruptie tussen het verband dit komt door de komst  van computer en media die niet sensors 
 
-Mijn aantekeningen van de theorie
+**Mijn aantekeningen van de theorie**
 Revers psychologie eerste stap herkenen van het probleem vragen stellen over het probleem zodat je kan helpen concrete oplossing geven.
 
-Communicatie onderzoek:
+**Communicatie onderzoek:**
 * Cybernetische traditie > systeemtheoretische benadering > machines informatie overdragen.
 * Semiotiek > focus op tekens en symbolen.
 * Linguïstiek > moeder taal aangeleerd.
@@ -295,7 +292,7 @@ Communicatie onderzoek:
 * Sociopsychologische traditie > benadrukt expressie, interactie en invloed > social media.
 * Kritische traditie > macht.
 
-Cybernetische traditie:
+**Cybernetische traditie:**
 Mens-Machine-Interactie & Machine-Machine-Interactie.
 Communicatie als zuivere vorm van informatiedracht.
 
@@ -332,21 +329,21 @@ Kanaal is het medium (intermenselijke communicatie bijv. telefoon).
 Decoderen wat betekend de boodschap.
 Feedback wederkerigheid is belangrijk.
 
-Factoren die effectieve communicatie kunnen bemoeilijken:
+**Factoren die effectieve communicatie kunnen bemoeilijken:**
 * Selectieve waarneming (filterwerking)
 * Informatie overlaad
 * Ruis overload
 * Emotionele overload
 * Semantische overload
 
-Communicatieve selectiemechanismen
+**Communicatieve selectiemechanismen**
 * Selectieve blootstellen (ruis filter)
 * Waarneming
 * interpretatie
 * acceptatie
 * selectief onthouden
 
-Onderscheiden ruis
+**Onderscheiden ruis**
 1. Fysieke Ruis = externe bron (geluidoverlast)
 2. Fysiologische Ruis = (mens: hart slag, bloeddruk)
 3. (Sociaal)psychologische Ruis = emotionele aspect 
@@ -362,7 +359,7 @@ Er is geen effectieve communicatie zonder emotie.
 Emoties zijn functioneel, ze hebben gunstige effecten voor individuen die leven in sociale groepen. 
 Emotie leer onderscheiden = cognitieve-, gedrag-, fysiologisch-, subjectieve component.
 
-Functies van communicatie: 
+**Functies van communicatie:**
 * Controle,
 * Identiteit,
 * Sociale interactie & emotionele expressie.
@@ -371,9 +368,8 @@ Functies van communicatie:
 **Sprint 12 ontwerp fase**
 **Iot product verhoud tot concept**
 
-Amazon iot prullenbak
-Dit is een prullenbak die staat aangesloten met internet cloud service. Ik heb niet goed op internet kunnen vinden wat deze prullenbak allemaal kan.
-Maar ik heb voor deze gekozen omdat deze past bij ons concept omdat draait om voedsel verspilling. Deze prullenbak zou mensen bewust kunnen maken wat ze allemaal weggooien. Door dat ons concept met de smart koelkast die aangeeft dat iets bijna over datum is zullen ze merken dat ze minder weggooien. Als de prullenbak zou samenwerken met de koelkast zou hij aan kunnen geven welke producten je weggooit, zodat hij weet dat product niet meer in de koelkast bevind.
+**Amazon iot prullenbak**
+Dit is een prullenbak die staat aangesloten met internet cloud service. Ik heb niet goed op internet kunnen vinden wat deze prullenbak allemaal kan. Maar ik heb voor deze gekozen omdat deze past bij ons concept omdat draait om voedsel verspilling. Deze prullenbak zou mensen bewust kunnen maken wat ze allemaal weggooien. Door dat ons concept met de smart koelkast die aangeeft dat iets bijna over datum is zullen ze merken dat ze minder weggooien. Als de prullenbak zou samenwerken met de koelkast zou hij aan kunnen geven welke producten je weggooit, zodat hij weet dat product niet meer in de koelkast bevind.
 
 
 # Week 4 Vakantie 
