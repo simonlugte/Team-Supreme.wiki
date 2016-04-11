@@ -1,6 +1,7 @@
 Dit is de persoonlijke pagina van Roland Donk:
 
 **Week 1**
+
 Sprint 1 prototype
 Werken testen met Q Edison
 
