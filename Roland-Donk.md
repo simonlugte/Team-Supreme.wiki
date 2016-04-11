@@ -26,6 +26,7 @@ Zie de teampagina.
 
 
 **Week 2**
+
 Sprint 2 prototype 
 Tijdens deze sprint heb ik kennis gemaakt met de arduino kit en wat de mogelijkheden hiervan zijn. Ook is er uitgelegd wat de verschillende onderdelen in het pakket zijn en wat deze doen. De eerst opdracht was om twee verschillende lichtjes te gelijk laten knipperen, de code hiervan is te vinden op de team pagina.
 
@@ -46,6 +47,7 @@ Het leek mij leuk om een creatie van jezelf uit te laten snijden.
 
 
 **Week 3**
+
 Sprint 3 prototype
 Elke student gaat aan de slag om één (unieke) sensor te laten werken. Dit gaat naast het werk om een testbaar prototype te maken, om je concept te verbeteren. Handig zou zijn om deze werkende sensor te gebruiken in je test.
 Het was aan de team de opdracht dat elk teamlid één (unieke) sensor werkend kreeg. Hiervoor hebben Nick en ik samen gewerkt om een buzzer in combinatie met een timer te laten werken voor ons fictief verhaal waarbij consumerings middelen over datum gaan in een koelkast. Hierbij hebben wij de volgende vragen beantwoord:
@@ -70,6 +72,7 @@ Voor dit experiment hebben wij (bij Argyle thuis) 3 verschillende gekleurde post
 
 
 **Week 4**
+
 Sprint 4 prototype
 Voor de opdracht van deze sprint was het de bedoeling om de arduino automatisch te laten reageren op commando’s uit je computer. Wij hebben dit geprobeerd, maar we kwamen er niet echt uit en hadden nog wel wat werk voor de boeg met ons concept. Daarom hebben we besloten om het concept te fine-tunen zodat wij voor de expo iets goed hadden om te laten zien.
 
