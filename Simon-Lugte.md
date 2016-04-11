@@ -13,6 +13,25 @@ Belangrijke punten ....
 **Prototype sprint:**
 In de eerste sprint hebben wij als team een Github aangemaakt voor de onderlingen taken en informatie uitwisseling. Hier hebben wij als team de mogelijkheden van de Edison Robot ontdekt. De Edison kan je door programma's Dingen aanleren . De robot heeft een Buzzer/klap detector, lichtsensor en infrarood. Door de Edison een barcode te laten scannen is hij is staat om bepaalde taken uit voeren. Met de EdWare software voor op de pc is het mogelijk om zelf opdrachten te geven aan de Edison. Door programma's en parcours te bouwen waar de Edsion mee getest kan worden. 
 
+Issue 1: Welke zintuigen en actuatoren kan ik bij mijn doelgroep aanspreken met Q-Edison?
+Voelen
+Communiceren
+Zien
+Geluid maken
+Lezen
+Reageren
+
+Issue 2: Wat kan de Q-Edison allemaal? Welke zintuigen heeft de Q-Edison (inputs)
+Obstakels detectere 
+Remote control
+Licht sensoren
+Geluid sensoren 
+Infrarood sensoren
+Line tracker
+Bron: https://meetedison.com/technical/
+
+Reflectie sprint:
+Dit was onze eerste les in de eerste week van dit nieuwe vak. Wij hebben een team Github account aangemaakt. Om al onze bevindingen en inzichten bij te houden tijdens deze module. Deze pagina heb ik beheerd omdat ik al eerder met Github heb gewerkt. Na deze start zijn wij gaan wij kijken wat wij met de Q-Edison robot konden doen. De bedoeling was dat wij de inputs en outputs van de robot gingen onderzoeken. Welke gedragingen kan de robot uitvoeren? In deze sprint heb ik geleerd wat de Q-Edison allemaal voor mogelijkheden aanbied. Deze mogelijkheden gaan wij bij de volgende spint gebruiken om te testen. Nu de waarneembare gedragingen van de Q-Edison weet te benoemen is het mogelijk om daarmee testen op te stellen. 
 --------------------------------------------------------------------------------------------------------------------------
 
 **Test sprint:**
@@ -30,6 +49,11 @@ C. Control variable (constante variabele) -> Welke andere variabele(n) kunnen me
 Maak hypotheses gebaseerd op bewijs. Leg uit hoe de variabelen veranderen en gemeet kunnen worden. Verzamel rauwe data, verwerk dit en persenteer het. Leg data uit aan de hand van patronen of interaties. Evalueer de hypothese, en de methodes en suggereer veranderingen. 
 
 Tijdens de eerste test hebben wij de Edison een sprintje laten trekken door de line controle uit te voeren. Wij hebben twee robotjes tegen elkaar laten sprinten door een lijn te volgens. Hier heb ik geleerd rekening te houden met een aantal variabele. Namelijk de spartpositie en de afstand waren de constante variabele. Daarnaast moest je ook rekening houden met de dikte van de lijn dit was de afhankelijke variabelen. Want dikker de lijn hoe meer de Edsion moest lezen. Daarnaast moest er ook rekening worden gehouden met de vuil op de wieltjes van de robots. 
+
+Reflectie sprint:
+Tijdens deze sprint hebben geleerd hoe je een gecontroleerd experiment kunt uitvoeren. Deze experimenten hebben wij uitgevoerd met de Q-Edison. Door uit de zoeken welke sneller van punt A naar punt B komt. De waarneembare gedraging waar wij gebruik van maken dit experiment is geluidsensor van de Q-Edison. Door gebruik te maken van klappen kan de robot naar voren rijden. Dit is te vergelijken met een hardloopwedstrijd. De hypothese die wij als team hebben vastgesteld bij dit experiment is: Welke loper is sneller? De 
+dependent variabele bij dit experiment zijn de tijd en de afstand die de lopers afleggen. De snelheid van een Q-Edison is afhankelijk van de hoeveelheid energie in de batterijen. Daarnaast spelen de hoeveelheid vuil op de wielen ook een rol. Hierdoor kan de snelheid worden belemmerd. Om zeker te werken hebben wij de batterijen van de roots ook nog verwisseld om te kijken of er een verschil in de snelheid zat. Kort om houd er bij een gecontroleerd experiment rekening mee dat er meerder factoren een rol kunnen spelen.
+
 
 
 --------------------------------------------------------------------------------------------------------------------------
