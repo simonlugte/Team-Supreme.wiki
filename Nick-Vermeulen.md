@@ -231,7 +231,6 @@ Deze les kregen we de theorie over cognitie en de semiotiek. Daar naast was het 
 Diagram ontwerpen voor concept**
 
 ￼￼![](http://supreme-ubicom.weebly.com/uploads/5/0/3/0/50302513/4175911_orig.jpg)
-Bron: _http://www.labinthewild.org/_
 _Mijn diagram_
 
 **Reflectie**
